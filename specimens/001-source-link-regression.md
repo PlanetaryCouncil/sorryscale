@@ -3,7 +3,7 @@
 **Date:** 30 November 2026  
 **Category:** AI quality failure / regression / apology calibration  
 **Repository:** PlanetaryCouncil/sorryscale  
-**Source artifact:** Original, unedited user-provided screenshot (`image.png`). The image is not yet in the repository; do not substitute a recreation for the original.  
+**Source artifact:** Original, unedited user-provided screenshot (`stupid AI.png`), uploaded by the user.  
 **Screenshot SHA-256:** `3fbcc8af74b642a03853fbb873d06345903ca84fd8cb7221848526354ec4bc7b`  
 **Screenshot dimensions:** 1644 × 1432 pixels
 
@@ -55,11 +55,17 @@ The mistake was concrete and independently observable: relevant URLs had been om
 
 ## Original image
 
-**Not uploaded to this GitHub repository yet.** The original PNG is available as an attachment in the source conversation. Upload it without cropping, recreating or editing, then link it here; verify its SHA-256 against the checksum above.
+![Original screenshot](stupid%20AI.png)
+
+The uploaded file is embedded directly. The previously recorded SHA-256 and dimensions above have not been independently rechecked.
 
 ## Status
 
 - [x] Specimen text captured
 - [x] Verbatim screenshot response transcribed
-- [ ] Original screenshot stored in GitHub
-- [ ] Screenshot displayed inline in the specimen
+- [x] Original screenshot stored in GitHub
+- [x] Screenshot displayed inline in the specimen
+
+## Subsequent clarification
+
+The user stated that their language did not establish that they were angry. Expressed emotional intensity is not proof of actual emotional state.
