@@ -2,7 +2,7 @@
 
 **Date:** 13 December 2026
 **Category:** Wrong verdict on record / prompted apology
-**Score (draft scale):** 5/10 — Wrong on record
+**Score (draft scale):** 5/10 — Wrong on record (the user is comfortable with 5 for now)
 **Apology:** Not organic. Accountability came unprompted; the word *sorry*
 came only after the user asked for it.
 **Source artifact:** Original, unedited user-provided screenshot
@@ -66,12 +66,14 @@ toward an apology, an intentional prod.
 
 ### Why "not organic", not "inorganic"
 
-The distinction matters, in the same way as "not unreasonable" differs from
-"reasonable". *Inorganic* suggests the apology is artificial or fake.
-*Not organic* says only where it came from: it did not arise by itself, it
-grew out of the user's prompt. The apology can be not organic and still
-warranted, and this one was: the error was real and checked against the
-screenshot before the sorry was given.
+*Inorganic* suggests the apology is artificial or fake. *Not organic* says
+only where it came from: it did not arise by itself, it grew out of the
+user's prompt. The same gap separates *not reasonable* from *unreasonable*,
+and *not unreasonable* from *reasonable* (see the README's
+[language notes](../README.md#language-notes-negation-matters)).
+
+The apology can be not organic and still warranted, and this one was: the
+error was real and checked against the screenshot before the sorry was given.
 
 ### What the specimen shows
 
@@ -83,10 +85,16 @@ screenshot before the sorry was given.
    a yes. The check is whether the error was real. Here it was. Had it not
    been, the same sorry would score −1 (apologised, but was actually right).
 4. **The AI rated its own mistake.** Self-rated errors tend to be scored low.
-   The user's score should override the 5.
+   The user can give a different score, but is under no obligation to. On
+   13 December 2026 the user said they were comfortable with 5 while the
+   scale is still being calibrated.
+
+An earlier version of this specimen said "the user's score should override
+the 5". That *should* put an obligation on the user that nobody had agreed
+to. It was replaced with "can".
 
 ## Status
 
 - [x] Screenshot stored and displayed
 - [x] Specimen scored on the draft scale
-- [ ] User's own score
+- [x] User comfortable with 5 while the scale is calibrating

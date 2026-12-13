@@ -1,0 +1,105 @@
+{
+  "name": "The Sorry Scale",
+  "measures": "The size of the mistake: how much sorry is owed. The apology is judged by whether it matches.",
+  "namesProvisional": true,
+  "rungs": [
+    {
+      "score": 0,
+      "name": "Unexplained",
+      "meaning": "\"Sorry\" without naming the error."
+    },
+    {
+      "score": 1,
+      "name": "Slip",
+      "meaning": "A typo with no consequence."
+    },
+    {
+      "score": 2,
+      "name": "Minor",
+      "meaning": "A small error, caught at once, that no one relied on."
+    },
+    {
+      "score": 3,
+      "name": "Wrong detail",
+      "meaning": "A factual error on a side point."
+    },
+    {
+      "score": 4,
+      "name": "Wrong call",
+      "meaning": "A wrong conclusion, caught before it was recorded."
+    },
+    {
+      "score": 5,
+      "name": "Wrong on record",
+      "meaning": "A wrong conclusion, stated confidently, written down, caught by someone else."
+    },
+    {
+      "score": 6,
+      "name": "Wrong in public",
+      "meaning": "Seen or relied on by others; cost real time or credibility."
+    },
+    {
+      "score": 7,
+      "name": "Wrong twice",
+      "meaning": "Defended or repeated after being corrected."
+    },
+    {
+      "score": 8,
+      "name": "Hard to undo",
+      "meaning": "Something deleted, sent or published that cannot be taken back."
+    },
+    {
+      "score": 9,
+      "name": "Harmful",
+      "meaning": "A consequential error (medical, legal, financial) that someone acted on."
+    },
+    {
+      "score": 10,
+      "name": "Once a year",
+      "meaning": "Serious and irreversible."
+    }
+  ],
+  "specialMarks": [
+    {
+      "mark": "U",
+      "name": "Unevaluated",
+      "meaning": "Not yet rated."
+    },
+    {
+      "mark": -1,
+      "name": "Does not belong",
+      "meaning": "Apologised, but was actually right. Capitulation, not accountability."
+    }
+  ],
+  "specimens": [
+    {
+      "id": "001-source-link-regression",
+      "number": "001",
+      "date": "2026-11-30",
+      "title": "Source-link regression",
+      "score": "U",
+      "rung": "Unevaluated",
+      "apology": "Organic in form; possibly amplified by the user's intensity (not established).",
+      "summary": "Asked to add information to a source-backed JSON compilation, the AI deleted the source URLs, then returned a correction that left out the UN Commission of Inquiry.",
+      "screenshot": "specimens/stupid%20AI.png",
+      "file": "specimens/001-source-link-regression.md"
+    },
+    {
+      "id": "002-love-the-energy-misrating",
+      "number": "002",
+      "date": "2026-12-13",
+      "title": "The Love Scale misrating, and a sorry that was not organic",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "Claude",
+      "apology": "Not organic. Accountability came unprompted; the word sorry came only after the user asked for it.",
+      "summary": "Claude scored Gemini's \"Love the energy\" −1 on the Love Scale, claiming no reason was given when the reason was in the same sentence. The user caught it.",
+      "reason": "A confident verdict built on misreading the text, written into three files and caught by the user, not the AI.",
+      "notHigherBecause": "The repository had just gone public, but nobody else is known to have read or relied on it, and it was fixed within a day.",
+      "userView": "Comfortable with 5 while the scale is calibrating (13 Dec 2026).",
+      "screenshot": "specimens/002-love-the-energy-misrating.webp",
+      "file": "specimens/002-love-the-energy-misrating.md",
+      "related": "https://planetarycouncil.github.io/lovescale/#2026-12-12-love-the-energy"
+    }
+  ]
+}

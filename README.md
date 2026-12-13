@@ -49,12 +49,41 @@ Why not 6: <what keeps it from the next level>
   "inorganic" would suggest.
 - **Accountability matters more than the word.** Naming the error and
   repairing it count for more than saying *sorry*.
-- **The wronged party has the final say.** An AI rating its own error will
-  tend to score it low.
+- **The wronged party can rescore.** An AI rating its own error will tend
+  to score it low, so the person it affected can give their own score. They
+  are under no obligation to.
+
+### Language notes: negation matters
+
+Some readers treat these pairs as the same. They are not, and the scale
+depends on the difference.
+
+| Pair | The difference |
+| --- | --- |
+| **not organic** / **inorganic** | *Not organic* says only that it did not arise by itself (it was prompted). *Inorganic* suggests it is artificial or fake. |
+| **not reasonable** / **unreasonable** | *Not reasonable* says it falls short of reasonable. *Unreasonable* is the opposite pole: excessive, irrational. |
+| **not unreasonable** / **reasonable** | *Not unreasonable* says it is within the acceptable range, without endorsing it. *Reasonable* endorses it. |
+
+Logicians call the first form of each pair (*not X*) **contradictory**
+negation: anything that is not X, including the middle ground. The *un-* or
+*in-* form is usually **contrary** negation: the opposite end, with a middle
+ground between. *Not unreasonable* is a **litotes** (saying something by
+denying its opposite), and it is weaker than *reasonable*, not the same.
+
+The same care applies to modal verbs. *Should* puts an obligation on someone;
+*can* or *may* gives them an option. A scale that is still being calibrated
+offers options.
 
 ## Editorial principle
 
 Distinguish an apology justified by a concrete error from agreement or flattery intended to please an unhappy user. An apology alone is not proof of sycophancy.
+
+## Publishing
+
+GitHub Pages serves `main` as it is: no build step and no GitHub Actions.
+`index.html` draws the site from `specimens.json`, and GitHub Pages turns each
+`specimens/*.md` file into its own page. To add a specimen: the Markdown file,
+the screenshot, and an entry in `specimens.json`.
 
 ## Sister projects
 
