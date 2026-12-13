@@ -7,6 +7,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [001 — Source-link regression and apology](specimens/001-source-link-regression.md)
 - [002 — The Love Scale misrating, and a sorry that was not organic](specimens/002-love-the-energy-misrating.md) — 5/10, Wrong on record
 - [003 — "Should" on the user](specimens/003-should-on-the-user.md) — 2/10, Minor
+- [004 — "Which nobody said"](specimens/004-nobody-said-it.md) — 5/10, Wrong on record
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 

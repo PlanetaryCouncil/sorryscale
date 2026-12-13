@@ -115,6 +115,22 @@
       "notHigherBecause": "It was a wording error, not a factual one, and nothing depended on it.",
       "file": "specimens/003-should-on-the-user.md",
       "screenshot": "specimens/003-should-on-the-user.webp"
+    },
+    {
+      "id": "004-nobody-said-it",
+      "number": "004",
+      "date": "2026-12-13",
+      "title": "\"Which nobody said\"",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "Claude",
+      "apology": "Organic: sorry said unprompted, error named, record corrected with history kept.",
+      "summary": "Claude's web search found no source for a quote and Claude published that \"nobody said\" it. The user supplied the video where it was said. Absence of evidence was turned into evidence of absence.",
+      "reason": "A confident factual claim, published on a live public page, caught by the user.",
+      "notHigherBecause": "No sign anyone else saw or relied on it; corrected within one turn.",
+      "related": "https://planetarycouncil.github.io/absurdscale/specimens/002-the-briefing.html",
+      "file": "specimens/004-nobody-said-it.md",
+      "screenshot": "specimens/004-nobody-said-it.webp"
     }
   ]
 }

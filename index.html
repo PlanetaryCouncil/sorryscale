@@ -75,7 +75,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-s
 </section>
 
 <footer>
-Sister scales: <a href="https://planetarycouncil.github.io/lovescale/">Love Scale</a> · <a href="https://laughterscale.com">Laughter Scale</a><br>
+Sister scales: <a href="https://planetarycouncil.github.io/lovescale/">Love Scale</a> · <a href="https://planetarycouncil.github.io/absurdscale/">Absurd Scale</a> · <a href="https://laughterscale.com">Laughter Scale</a><br>
 Text drafted by AI, directed and edited by Mars Robertson. Data: <a href="specimens.json">specimens.json</a>.
 </footer>
 </div>
@@ -111,7 +111,7 @@ function card(sp) {
   if (sp.userView) dl.append(el('dt', {}, 'User'), el('dd', {}, sp.userView));
   if (dl.children.length) c.append(dl);
   const links = [el('a', {href: page(sp.file)}, 'Full record →')];
-  if (sp.related) links.push(' · ', el('a', {href: sp.related}, 'Related Love Scale specimen'));
+  if (sp.related) links.push(' · ', el('a', {href: sp.related}, sp.related.includes('absurdscale') ? 'Related Absurd Scale specimen' : 'Related Love Scale specimen'));
   c.append(el('p', {}, ...links));
   return c;
 }
