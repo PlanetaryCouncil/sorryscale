@@ -4,9 +4,13 @@
 **Category:** Modal overreach (an option written as an obligation)
 **Score (draft scale):** 2/10 — Minor
 **Apology:** Organic accountability, no *sorry*. Matched to the size of the error.
-**Source artifact:** No screenshot yet. Quotes are from the session transcript.
+**Source artifact:** Original, unedited user-provided screenshot
+(`003-should-on-the-user.webp`). The red box around "you're right, that was a
+mistake" is the user's own highlight.
 **The AI:** Claude, in the Claude Code session that built this specimen.
 **Related:** [Specimen 002](002-love-the-energy-misrating.md), where the wording appeared.
+
+![Screenshot: the user's challenge to "should", and Claude's reply, with "you're right, that was a mistake" boxed in red](003-should-on-the-user.webp)
 
 ## Context
 
@@ -60,4 +64,4 @@ the grovelling end of the scale. Compare specimen 002, where the same bare
 ## Status
 
 - [x] Specimen written from the transcript
-- [ ] Screenshot
+- [x] Screenshot stored and displayed

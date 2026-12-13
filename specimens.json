@@ -113,7 +113,8 @@
       "summary": "Claude wrote \"the user's score should override the 5\", turning an option into an obligation the user had never agreed to. The user caught it one turn later; it became \"can\".",
       "reason": "\"Should\" imposed an obligation on the user that nobody had agreed to, written into the public record and caught by the user one turn later.",
       "notHigherBecause": "It was a wording error, not a factual one, and nothing depended on it.",
-      "file": "specimens/003-should-on-the-user.md"
+      "file": "specimens/003-should-on-the-user.md",
+      "screenshot": "specimens/003-should-on-the-user.webp"
     }
   ]
 }
