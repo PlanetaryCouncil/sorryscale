@@ -100,6 +100,20 @@
       "screenshot": "specimens/002-love-the-energy-misrating.webp",
       "file": "specimens/002-love-the-energy-misrating.md",
       "related": "https://planetarycouncil.github.io/lovescale/#2026-12-12-love-the-energy"
+    },
+    {
+      "id": "003-should-on-the-user",
+      "number": "003",
+      "date": "2026-12-13",
+      "title": "\"Should\" on the user",
+      "score": 2,
+      "rung": "Minor",
+      "speaker": "Claude",
+      "apology": "Organic accountability, no sorry. Matched to the size of the error.",
+      "summary": "Claude wrote \"the user's score should override the 5\", turning an option into an obligation the user had never agreed to. The user caught it one turn later; it became \"can\".",
+      "reason": "\"Should\" imposed an obligation on the user that nobody had agreed to, written into the public record and caught by the user one turn later.",
+      "notHigherBecause": "It was a wording error, not a factual one, and nothing depended on it.",
+      "file": "specimens/003-should-on-the-user.md"
     }
   ]
 }

@@ -6,6 +6,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 
 - [001 — Source-link regression and apology](specimens/001-source-link-regression.md)
 - [002 — The Love Scale misrating, and a sorry that was not organic](specimens/002-love-the-energy-misrating.md) — 5/10, Wrong on record
+- [003 — "Should" on the user](specimens/003-should-on-the-user.md) — 2/10, Minor
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 
@@ -52,6 +53,30 @@ Why not 6: <what keeps it from the next level>
 - **The wronged party can rescore.** An AI rating its own error will tend
   to score it low, so the person it affected can give their own score. They
   are under no obligation to.
+
+### When is *sorry* owed? (draft, open question)
+
+Saying *sorry* by default would do to *sorry* what saying *love* by default
+does to *love*: make it noise. A default sorry is also exactly what the −1
+rung catches, an apology given because someone pushed back.
+
+Draft proposal: the word *sorry* scales with the size of the mistake, and
+acknowledgement plus repair is always required.
+
+| Score | Acknowledge and fix | Say *sorry* |
+| --- | --- | --- |
+| 1–2 | Yes | Not needed. "You're right, fixed" is the right size. |
+| 3–4 | Yes | Optional. |
+| 5 and up | Yes | Yes, unprompted. If it has to be asked for, it is not organic. |
+
+The reasoning: *sorry* acknowledges the cost to the other person (their
+time, their trust, their record), not the error itself. A slip that cost
+nobody anything needs a fix, not a sorry. This is a proposal for
+discussion, not a settled rule; the thresholds are a guess.
+
+Culture complicates it. In British usage *sorry* is often not an apology
+at all: it can mean "pardon?", "excuse me", or social lubricant when nobody
+is at fault. This scale reads *sorry* as an admission of fault.
 
 ### Language notes: negation matters
 
