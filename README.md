@@ -49,6 +49,10 @@ Why not 6: <what keeps it from the next level>
   *not organic* one is drawn out by a prompt toward apology. "Not organic"
   says where it came from; it does not say the apology is fake, which
   "inorganic" would suggest.
+- **Primed.** A third case: unprompted by the person, but drawn out by a
+  standing rule the speaker knows it is measured by, such as this scale's
+  own "5 and above needs a sorry". Not organic, not asked for. Expect it to
+  be common once AIs know the rules they are scored by. See specimen 004.
 - **Accountability matters more than the word.** Naming the error and
   repairing it count for more than saying *sorry*.
 - **The wronged party can rescore.** An AI rating its own error will tend

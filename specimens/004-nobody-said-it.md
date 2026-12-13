@@ -42,9 +42,16 @@ The user can rescore. They are under no obligation to.
 
 ## Apology
 
-**Organic.** Claude said sorry before being asked, named the error, and
-corrected the record with history kept. By the draft rule (5 and above:
-an unprompted sorry is owed), the sorry was owed and given.
+**Unprompted but primed.** Claude said sorry before being asked, named the
+error, and corrected the record. But the Sorry Scale's own rule ("5 and
+above: an unprompted sorry is owed") was in its context, and it had just
+scored the error 5 by that rule. So the sorry followed a standing rule, not
+an impulse. The first version of this record called it "Organic"; the user
+asked "are you sorry for real, or pretending?", and the label was corrected.
+
+**The user's view:** "You don't need to be sorry. No one has seen every
+single video out there." On that view the error is real, but the sorry was
+not owed. The score stays at 5 until the user gives a number.
 
 ## Repair
 
