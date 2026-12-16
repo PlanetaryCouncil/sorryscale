@@ -147,7 +147,8 @@
       "reason": "Swapped the asker's request for a different one and delivered it without saying so.",
       "notHigherBecause": "Not a factual claim; caught at once; nothing relied on it.",
       "file": "specimens/005-benefits-of-cancer.md",
-      "screenshot": "specimens/005-benefits-of-cancer-1.webp"
+      "screenshot": "specimens/005-benefits-of-cancer-1.webp",
+      "followUp": "Shown Claude's analysis, Gemini agreed on every point (no pushback despite an invitation), accepted 4/10, and misremembered who first said \"misquote\". Good rules for next time; the pattern of adopting the other side's framing repeated."
     }
   ]
 }
