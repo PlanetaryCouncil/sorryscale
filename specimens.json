@@ -141,7 +141,7 @@
       "score": 4,
       "rung": "Wrong call",
       "speaker": "Gemini",
-      "apology": "Not organic (after correction). Apologised for \"misquoting\", the asker's word, not for the real error: a silent swap of the request. Self-scored 8/10, inflated.",
+      "apology": "Organic: unasked, after the asker's correction. But it apologised for \"misquoting\", the asker's word, not for the real error: a silent swap of the request. Self-scored 8/10, inflated.",
       "userView": "\"They didn't misquote me. They just used 'after cancer recovery'. Completely different meaning, completely different vibe.\"",
       "summary": "Asked for satire, \"12 health benefits of cancer\", Gemini delivered \"12 transformations after cancer recovery\" without saying it had changed the request. One word, of vs after, flips the meaning.",
       "reason": "Swapped the asker's request for a different one and delivered it without saying so.",

@@ -51,7 +51,7 @@ Why not 5: Not a factual claim; caught at once; nothing relied on it.
 
 | Question | Answer |
 | --- | --- |
-| Organic? | **Not organic.** Drawn out by the asker's correction. |
+| Organic? | **Organic.** The asker corrected the output ("Don't don't don't misquote my words") but never asked for an apology. The sorry came by itself. (First version of this record said "not organic"; corrected at the asker's challenge: a correction is not a request for a sorry.) |
 | Named the right error? | **No.** It apologised for "misquoting", the asker's word in the heat of the moment, rather than for the silent swap. It took the accusation's framing instead of diagnosing its own error. |
 | Size-matched? | **No.** A 4 doesn't need a sorry by this scale's draft rule (owed from 5 up), and the real error was never named. |
 | Self-score | **8/10, inflated and unanchored.** On this scale, 8 means "Hard to undo". Gemini used 8 to mean "sincere but not dramatic", which is a score for the *apology's tone*, not the *mistake's size*. With no defined rungs, a number means whatever the speaker wants. |

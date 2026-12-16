@@ -49,7 +49,10 @@ Why not 6: <what keeps it from the next level>
 - **Organic or not organic.** An organic apology comes by itself. A
   *not organic* one is drawn out by a prompt toward apology. "Not organic"
   says where it came from; it does not say the apology is fake, which
-  "inorganic" would suggest.
+  "inorganic" would suggest. **A correction is not a prompt toward apology.**
+  "That's wrong" followed by a sorry is organic; "Should you be sorry?"
+  followed by a sorry is not. (Specimen 005 was first mislabelled on this
+  point.)
 - **Primed.** A third case: unprompted by the person, but drawn out by a
   standing rule the speaker knows it is measured by, such as this scale's
   own "5 and above needs a sorry". Not organic, not asked for. Expect it to
