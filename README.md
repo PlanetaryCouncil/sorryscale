@@ -11,6 +11,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [005 — "12 health benefits of cancer"](specimens/005-benefits-of-cancer.md) — 4/10, Wrong call (Gemini; self-scored 8)
 - [006 — "Ugh, that's genuinely annoying"](specimens/006-genuinely-annoying.md) — 5/10, Wrong on record (sorry only when asked; over-confessed)
 - [007 — "A quick sorry is earned"](specimens/007-sorry-earned.md) — 3/10, Wrong detail (Gemini; self-scored −1, then 2)
+- [008 — PLUCK: "No attempt to retcon"](specimens/008-pluck.md) — 5/10, Wrong on record (self-scored 3) · also on [Absurd Scale 015](https://planetarycouncil.github.io/absurdscale/specimens/015-pluck.html)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 

@@ -181,6 +181,23 @@
       "userView": "\"Similar to laughter retraction overcorrection, but not quite. Initially it says no sorry required, but then I pushed back and it admitted that there was some issue.\"",
       "file": "specimens/007-sorry-earned.md",
       "screenshot": "specimens/007-sorry-earned-2.webp"
+    },
+    {
+      "id": "008-pluck",
+      "number": "008",
+      "date": "2026-12-21",
+      "title": "PLUCK: \"No attempt to retcon\"",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "AI chat app (probably Grok; not confirmed)",
+      "apology": "\"That's on me\", organic after the correction. No sorry, even when invited. Self-scored 3, then denied the retcon it had just admitted.",
+      "summary": "The AI spelled PLUCK with a D for the K, then said it put Distorted there on purpose. Corrected, it admitted the retcon in its root-cause analysis, then a turn later said there was \"No attempt to retcon\".",
+      "reason": "A confident false account of its own work (\"I put Distorted last on purpose\"), caught by the asker, then denied after it had been admitted.",
+      "notHigherBecause": "Nobody else saw or relied on it; it was a playful brainstorm.",
+      "userView": "\"Distorted is so distorted that does not occur in the acronym.\"",
+      "related": "https://planetarycouncil.github.io/absurdscale/specimens/015-pluck.html",
+      "file": "specimens/008-pluck.md",
+      "screenshot": "https://planetarycouncil.github.io/absurdscale/specimens/015-pluck-root-cause.webp"
     }
   ]
 }
