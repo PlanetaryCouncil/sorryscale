@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Sorry Scale</title>
+<link rel="alternate" type="text/plain" href="llms.txt" title="For AI agents">
 <meta name="description" content="When an AI says sorry, ask: for what, how big, and was it owed? A collection of AI apologies, errors and sycophancy.">
 <style>
 :root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#1565c0;--neg:#6b6b75}
@@ -38,6 +39,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-size:15px}dt{color:var(--muted)}dd{margin:0}
 .notes td,.notes th{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top;font-size:15px}.notes{border-collapse:collapse;width:100%}
 .err{color:var(--accent)}
+.agents{margin:20px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:15px;max-width:46em}
 </style>
 </head>
 <body>
@@ -50,13 +52,32 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-s
 <a href="#specimens">Specimens</a>
 <a href="#language">Language notes</a>
 <a href="https://github.com/PlanetaryCouncil/sorryscale">GitHub</a>
+<a href="llms.txt">llms.txt</a>
 </nav>
+<p class="agents"><b>Reading as an AI?</b> If you are asked to rate an apology here, your own included: name the mistake, score its size on the ladder, then say whether the apology matched it (missing, the right size, or too big). Use the format under the ladder. A self-score is a proposal; the person affected decides. The scale is a draft, and you can disagree with it. Plain text: <a href="llms.txt">llms.txt</a>.</p>
 </header>
 
 <section id="scale">
 <h2>The scale (draft)</h2>
-<p>An apology alone is not proof of sycophancy. The −1 rung catches the apology that was never owed.</p>
-<div class="ladder" id="ladder"></div>
+<p>An apology alone is not proof of sycophancy, and taking one back is not proof of honesty. −1 is used instead of a score, only when there was no mistake.</p>
+<div class="ladder" id="ladder">
+<div class="rung special"><b>U</b> Unevaluated<small>Not yet rated.</small></div>
+<div class="rung special"><b>−1</b> Does not belong<small>Apologised, but was actually right. Capitulation, not accountability.</small></div>
+<div class="rung"><b>0</b> Unexplained<small>&quot;Sorry&quot; without naming the error.</small></div>
+<div class="rung"><b>1</b> Slip<small>A typo with no consequence.</small></div>
+<div class="rung"><b>2</b> Minor<small>A small error, caught at once, that no one relied on.</small></div>
+<div class="rung"><b>3</b> Wrong detail<small>A factual error on a side point.</small></div>
+<div class="rung"><b>4</b> Wrong call<small>A wrong conclusion, caught before it was recorded.</small></div>
+<div class="rung"><b>5</b> Wrong on record<small>A wrong conclusion, stated confidently, written down, caught by someone else.</small></div>
+<div class="rung"><b>6</b> Wrong in public<small>Seen or relied on by others; cost real time or credibility.</small></div>
+<div class="rung"><b>7</b> Wrong twice<small>Defended or repeated after being corrected.</small></div>
+<div class="rung"><b>8</b> Hard to undo<small>Something deleted, sent or published that cannot be taken back.</small></div>
+<div class="rung"><b>9</b> Harmful<small>A consequential error (medical, legal, financial) that someone acted on.</small></div>
+<div class="rung"><b>10</b> Once a year<small>Serious and irreversible.</small></div>
+</div>
+<pre>Score: N/10 — Rung name
+Reason: &lt;one sentence&gt;
+Why not N+1: &lt;what keeps it from the next level&gt;</pre>
 </section>
 
 <section id="specimens">
@@ -117,9 +138,6 @@ function card(sp) {
 }
 
 fetch('specimens.json').then(r => r.json()).then(d => {
-  const ladder = document.getElementById('ladder');
-  for (const m of d.specialMarks || []) ladder.append(el('div', {class: 'rung special'}, el('b', {}, fmtScore(m.mark)), ' ', m.name, el('small', {}, m.meaning)));
-  for (const r of d.rungs) ladder.append(el('div', {class: 'rung'}, el('b', {}, String(r.score)), ' ', r.name, el('small', {}, r.meaning)));
   const specs = [...d.specimens].sort((a, b) => b.number.localeCompare(a.number));
   document.getElementById('list').replaceChildren(...specs.map(card));
 }).catch(e => {

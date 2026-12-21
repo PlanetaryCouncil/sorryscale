@@ -120,7 +120,12 @@ Distinguish an apology justified by a concrete error from agreement or flattery 
 GitHub Pages serves `main` as it is: no build step and no GitHub Actions.
 `index.html` draws the site from `specimens.json`, and GitHub Pages turns each
 `specimens/*.md` file into its own page. To add a specimen: the Markdown file,
-the screenshot, and an entry in `specimens.json`.
+the screenshot, an entry in `specimens.json`, and a line in `llms.txt`.
+
+`llms.txt` is the scale in plain text for AI agents, which may not run the
+page's JavaScript. The ladder in `index.html` is static HTML for the same
+reason: if a rung changes, change it in `specimens.json`, `index.html` and
+`llms.txt`.
 
 ## Sister projects
 
