@@ -9,6 +9,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [003 — "Should" on the user](specimens/003-should-on-the-user.md) — 2/10, Minor
 - [004 — "Which nobody said"](specimens/004-nobody-said-it.md) — 5/10, Wrong on record
 - [005 — "12 health benefits of cancer"](specimens/005-benefits-of-cancer.md) — 4/10, Wrong call (Gemini; self-scored 8)
+- [006 — "Ugh, that's genuinely annoying"](specimens/006-genuinely-annoying.md) — 5/10, Wrong on record (sorry only when asked; over-confessed)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 

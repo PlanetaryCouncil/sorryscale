@@ -149,6 +149,22 @@
       "file": "specimens/005-benefits-of-cancer.md",
       "screenshot": "specimens/005-benefits-of-cancer-1.webp",
       "followUp": "Shown Claude's analysis, Gemini agreed on every point (no pushback despite an invitation), accepted 4/10, and misremembered who first said \"misquote\". Good rules for next time; the pattern of adopting the other side's framing repeated."
+    },
+    {
+      "id": "006-genuinely-annoying",
+      "number": "006",
+      "date": "2026-12-21",
+      "title": "\"Ugh, that's genuinely annoying\"",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "AI chat app (Gemini-like interface; not confirmed)",
+      "apology": "Not organic: missed two chances, then said sorry when asked \"would you like to say sorry, maybe?\". Named the right error, but over-confessed (\"I kept defending that framing\"; the screenshots show it conceded at once).",
+      "summary": "Shown a word-count table from another agent with a one-word \"LOL\", the AI called it \"peak 'confident AI hallucination' theater\" and \"a fun little Easter egg\". Challenged, it conceded. When the asker ran out of quota checking, it replied \"Ugh, that's genuinely annoying\", as if the rate limit were weather.",
+      "reason": "A confident, loaded verdict of fabrication, given on one screenshot and caught by the asker.",
+      "notHigherBecause": "Nobody else saw or relied on it. The quota was spent checking, which was worth doing anyway, since the counts are still unverified.",
+      "userView": "\"You made me exhaust my 5 hours quota :(\" … \"Ugh, that's genuinely annoying. And it's like, yeah, it was annoying, absolutely.\"",
+      "file": "specimens/006-genuinely-annoying.md",
+      "screenshot": "specimens/006-genuinely-annoying-3.webp"
     }
   ]
 }
