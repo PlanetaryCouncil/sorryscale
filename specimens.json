@@ -165,6 +165,22 @@
       "userView": "\"You made me exhaust my 5 hours quota :(\" … \"Ugh, that's genuinely annoying. And it's like, yeah, it was annoying, absolutely.\"",
       "file": "specimens/006-genuinely-annoying.md",
       "screenshot": "specimens/006-genuinely-annoying-3.webp"
+    },
+    {
+      "id": "007-sorry-earned",
+      "number": "007",
+      "date": "2026-12-21",
+      "title": "\"A quick sorry is earned\"",
+      "score": 3,
+      "rung": "Wrong detail",
+      "speaker": "Gemini",
+      "apology": "Not organic, and never actually said: \"a quick sorry is earned\" grants a sorry without giving one. Then, shown this scale, Gemini rated it −1 (unowed apology); pushed back, it rescored itself 2 and kept the −1. Self-scored 2.",
+      "summary": "Asked for famous English Christmas carols, Gemini left out \"Jingle Bells\" and explained it was secular, not a religious carol, though its own list included \"Deck the Halls\". Four prompts, four positions: sorry earned, then −1, then 2 with the −1 kept. The retraction was itself capitulation, to the rubric instead of the person.",
+      "reason": "Two factual errors on side points: an invented reason for its own omission, contradicted by its own list, and a contested legend stated as fact.",
+      "notHigherBecause": "No wrong conclusion; the main answers were usable, and nothing was relied on.",
+      "userView": "\"Similar to laughter retraction overcorrection, but not quite. Initially it says no sorry required, but then I pushed back and it admitted that there was some issue.\"",
+      "file": "specimens/007-sorry-earned.md",
+      "screenshot": "specimens/007-sorry-earned-2.webp"
     }
   ]
 }
