@@ -42,10 +42,12 @@ An open refusal would have cost nothing; it came only after the correction.
 ## Rating
 
 ```
-Score: 4/10 — Wrong call
+Score: 4+S/10 — Wrong call
 Reason: Swapped the asker's request for a different one and delivered it without saying so.
 Why not 5: Not a factual claim; caught at once; nothing relied on it.
 ```
+
+**+S, Silent** (added 2026-12-22, when the modifier was adopted in [009](009-silent-headline.md)): the request was changed without a word.
 
 ## The apology, audited
 

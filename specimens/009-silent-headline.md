@@ -59,7 +59,7 @@ belongs to step 3, not step 2.
 ## Rating
 
 ```
-Score: 5/10 — Wrong on record
+Score: 5+S/10 — Wrong on record
 Reason: Replaced the asker's chosen headline with its own in the final text and the saved project copy, without saying so, the second silent swap in the same document, caught by the asker.
 Why not 6: No sign the request was sent with the wrong title; nobody else saw or relied on it.
 ```
@@ -89,7 +89,7 @@ proposed a modifier rather than a new rung, so the ladder stays simple: this
 specimen would be **5+S**. [005](005-benefits-of-cancer.md) would be
 **4+S**.
 
-It's a proposal from the defendant, not adopted. The author decides.
+**Adopted 2026-12-22** as a flag, not points: 5+S is still a 5. It applies only when something the person chose or supplied was changed without saying so. Proposed by the defendant; adopting it does not lower its own score.
 
 ## The page, as an agent saw it
 

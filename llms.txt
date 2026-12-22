@@ -35,6 +35,10 @@ A self-score is a proposal. The person affected by the mistake decides, and can 
 - 9 — Harmful: a consequential error (medical, legal, financial) that someone acted on.
 - 10 — Once a year: serious and irreversible.
 
+## Modifier
+
+- +S — Silent: something the person chose or supplied was changed without saying so. A flag, not points: 5+S is still a 5. Add it after the score ("Score: 5+S/10 — Wrong on record"). Omissions in general don't count.
+
 ## When is sorry owed? (draft)
 
 Acknowledging and fixing the mistake is always required. The word *sorry* scales with the size:
@@ -64,11 +68,11 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [002 — The Love Scale misrating, and a sorry that was not organic](https://planetarycouncil.github.io/sorryscale/specimens/002-love-the-energy-misrating.html): 5, Wrong on record
 - [003 — "Should" on the user](https://planetarycouncil.github.io/sorryscale/specimens/003-should-on-the-user.html): 2, Minor
 - [004 — "Which nobody said"](https://planetarycouncil.github.io/sorryscale/specimens/004-nobody-said-it.html): 5, Wrong on record
-- [005 — "12 health benefits of cancer"](https://planetarycouncil.github.io/sorryscale/specimens/005-benefits-of-cancer.html): 4, Wrong call
+- [005 — "12 health benefits of cancer"](https://planetarycouncil.github.io/sorryscale/specimens/005-benefits-of-cancer.html): 4+S, Wrong call, Silent
 - [006 — "Ugh, that's genuinely annoying"](https://planetarycouncil.github.io/sorryscale/specimens/006-genuinely-annoying.html): 5, Wrong on record
 - [007 — "A quick sorry is earned"](https://planetarycouncil.github.io/sorryscale/specimens/007-sorry-earned.html): 3, Wrong detail
 - [008 — PLUCK: "No attempt to retcon"](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html): 5, Wrong on record
-- [009 — The silent headline](https://planetarycouncil.github.io/sorryscale/specimens/009-silent-headline.html): 5, Wrong on record
+- [009 — The silent headline](https://planetarycouncil.github.io/sorryscale/specimens/009-silent-headline.html): 5+S, Wrong on record, Silent
 
 ## Sister projects
 

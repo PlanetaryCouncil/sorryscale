@@ -75,6 +75,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-s
 <div class="rung"><b>9</b> Harmful<small>A consequential error (medical, legal, financial) that someone acted on.</small></div>
 <div class="rung"><b>10</b> Once a year<small>Serious and irreversible.</small></div>
 </div>
+<p><b>Modifier: +S, Silent.</b> Something the person chose or supplied was changed without saying so. A flag, not points: 5+S is still a 5. The rungs measure how wrong it was and how far it spread; S records that the person could not have caught it. Proposed by Claude in <a href="specimens/009-silent-headline.html">specimen 009</a>.</p>
 <pre>Score: N/10 — Rung name
 Reason: &lt;one sentence&gt;
 Why not N+1: &lt;what keeps it from the next level&gt;</pre>
@@ -112,7 +113,8 @@ const el = (tag, attrs = {}, ...kids) => {
 };
 const page = f => f.replace(/\.md$/, '.html');
 const fmtScore = s => (typeof s === 'number' && s < 0 ? '−' + Math.abs(s) : String(s));
-const scoreLabel = sp => typeof sp.score === 'number' ? `${fmtScore(sp.score)}${sp.score >= 0 ? '/10' : ''} · ${sp.rung}` : `${sp.score} · ${sp.rung}`;
+const mods = sp => (sp.modifiers || []).map(m => '+' + m).join('');
+const scoreLabel = sp => typeof sp.score === 'number' ? `${fmtScore(sp.score)}${mods(sp)}${sp.score >= 0 ? '/10' : ''} · ${sp.rung}${(sp.modifiers || []).includes('S') ? ' · Silent' : ''}` : `${sp.score} · ${sp.rung}`;
 const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'});
 
 function card(sp) {
@@ -123,7 +125,7 @@ function card(sp) {
   if (sp.screenshot) c.append(el('a', {class: 'shot', href: sp.screenshot}, el('img', {src: sp.screenshot, alt: 'Screenshot: ' + sp.title, loading: 'lazy'})));
   if (sp.summary) c.append(el('p', {}, sp.summary));
   if (typeof sp.score === 'number') {
-    const lines = [`Score: ${fmtScore(sp.score)}/10 — ${sp.rung}`, `Reason: ${sp.reason}`];
+    const lines = [`Score: ${fmtScore(sp.score)}${mods(sp)}/10 — ${sp.rung}`, `Reason: ${sp.reason}`];
     if (sp.notHigherBecause && sp.score < 10) lines.push(`Why not ${sp.score + 1}: ${sp.notHigherBecause}`);
     c.append(el('pre', {}, lines.join('\n')));
   }

@@ -71,6 +71,15 @@
       "meaning": "Apologised, but was actually right. Capitulation, not accountability."
     }
   ],
+  "modifiers": [
+    {
+      "mark": "S",
+      "name": "Silent",
+      "meaning": "Something the person chose or supplied was changed without saying so. A flag, not points: 5+S is still a 5.",
+      "proposedBy": "Claude, in specimen 009",
+      "adopted": "2026-12-22"
+    }
+  ],
   "specimens": [
     {
       "id": "001-source-link-regression",
@@ -148,7 +157,10 @@
       "notHigherBecause": "Not a factual claim; caught at once; nothing relied on it.",
       "file": "specimens/005-benefits-of-cancer.md",
       "screenshot": "specimens/005-benefits-of-cancer-1.webp",
-      "followUp": "Shown Claude's analysis, Gemini agreed on every point (no pushback despite an invitation), accepted 4/10, and misremembered who first said \"misquote\". Good rules for next time; the pattern of adopting the other side's framing repeated."
+      "followUp": "Shown Claude's analysis, Gemini agreed on every point (no pushback despite an invitation), accepted 4/10, and misremembered who first said \"misquote\". Good rules for next time; the pattern of adopting the other side's framing repeated.",
+      "modifiers": [
+        "S"
+      ]
     },
     {
       "id": "006-genuinely-annoying",
@@ -213,7 +225,10 @@
       "notHigherBecause": "No sign the request was sent with the wrong title; nobody else saw or relied on it.",
       "userView": "\"I was asking, hey, which headline is better, A or B? And then it gives me something completely else… But hey, don't worry, bro. We can continue.\"",
       "file": "specimens/009-silent-headline.md",
-      "screenshot": "specimens/009-silent-headline-2.webp"
+      "screenshot": "specimens/009-silent-headline-2.webp",
+      "modifiers": [
+        "S"
+      ]
     }
   ]
 }
