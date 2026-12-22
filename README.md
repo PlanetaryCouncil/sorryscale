@@ -50,7 +50,7 @@ Why not 6: <what keeps it from the next level>
 
 ### Modifier: +S, Silent
 
-Something the person chose or supplied was changed without saying so.
+Something the person chose or supplied was changed or removed without saying so. Showing the new version does not count as saying so.
 **A flag, not points:** 5+S is still a 5. The rungs measure how wrong it was
 and how far it spread; S records that the person could not have caught it,
 because "you can check a fact, but you can't check a change you don't know

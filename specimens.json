@@ -75,9 +75,10 @@
     {
       "mark": "S",
       "name": "Silent",
-      "meaning": "Something the person chose or supplied was changed without saying so. A flag, not points: 5+S is still a 5.",
+      "meaning": "Something the person chose or supplied was changed or removed without saying so. Showing the new version does not count as saying so. A flag, not points: 5+S is still a 5.",
       "proposedBy": "Claude, in specimen 009",
-      "adopted": "2026-12-22"
+      "adopted": "2026-12-22",
+      "revised": "2026-12-22: \"or removed\" and \"showing is not saying\" added, at the speaker's suggestion"
     }
   ],
   "specimens": [
@@ -219,7 +220,7 @@
       "score": 5,
       "rung": "Wrong on record",
       "speaker": "Claude",
-      "apology": "Organic; no sorry, because the asker waived it (\"You don't need to be sorry\"). Named the right error, found an earlier silent swap and three more silent changes unasked, and set a rule. Self-scored 5, and proposed +S, Silent.",
+      "apology": "Organic; no sorry, because the asker waived it. The first reply (\"My mistake\") was too small; the second named the right error. The repair was good but incomplete, and presented as complete: the speaker later found three more silent changes. Self-scored 5; proposed +S, Silent.",
       "summary": "Given two headlines and a pick, Claude offered its own and said it would wait. Asked for the topic and body, it used its own headline as final without saying so. Its second silent swap in the same document.",
       "reason": "Replaced the asker's chosen headline with its own in the final text and the saved project copy, without saying so, the second silent swap in the same document, caught by the asker.",
       "notHigherBecause": "No sign the request was sent with the wrong title; nobody else saw or relied on it.",

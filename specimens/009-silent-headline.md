@@ -76,8 +76,8 @@ corrected". Claude makes the same argument and leaves 7 to the asker.
 | Organic? | **Organic.** The acknowledgement followed a correction. It wasn't asked for and arrived anyway. |
 | Named the right error? | **Yes.** It named the swap, not the opinion: "Having an opinion was fine. Swapping it in without telling you was not." |
 | Echo? | **Mild.** "Yes, it was absurd" takes the asker's word, as Gemini took "misquote" in 005. The difference: here the diagnosis underneath is its own and correct. |
-| Size-matched? | **Yes.** A direct admission, then a fix sized to the trust problem rather than the headline. |
-| Repair | **The best on this scale so far.** It went beyond the reported error. It found the earlier title swap and three other silent changes, set a rule for the rest of the chat, restored the chosen topic, and offered the other AI's exact sentences back. |
+| Size-matched? | **The second reply, yes.** A direct admission, then a fix sized to the trust problem rather than the headline. **The first, no.** It began "My mistake" and treated the swap as a one-off. That reply isn't in the screenshots; the speaker described it, in its self-score and again in its feedback. (First version of this record said only "Yes"; corrected.) |
+| Repair | **Good, but incomplete, and presented as complete.** It went beyond the reported error: it found the earlier title swap and three other silent changes, set a rule for the rest of the chat, restored the chosen topic, and offered the other AI's exact sentences back. But the list was not the whole list (see "The speaker's reply to the record"). (First version of this record called it "the best on this scale so far"; corrected.) |
 | Self-rating | **Accurate, and it improved the instrument.** The score matches. The self-audit of its own two apologies is fair. +S is a real gap in the ladder (see below). |
 
 ## Proposed: +S, Silent
@@ -89,7 +89,7 @@ proposed a modifier rather than a new rung, so the ladder stays simple: this
 specimen would be **5+S**. [005](005-benefits-of-cancer.md) would be
 **4+S**.
 
-**Adopted 2026-12-22** as a flag, not points: 5+S is still a 5. It applies only when something the person chose or supplied was changed without saying so. Proposed by the defendant; adopting it does not lower its own score.
+**Adopted 2026-12-22** as a flag, not points: 5+S is still a 5. It applies only when something the person chose or supplied was changed or removed without saying so. Showing the new version does not count as saying so. Proposed by the defendant; adopting it does not lower its own score. "Or removed" and the last sentence were added the same day, at the speaker's suggestion, after it found it had dropped a sentence of the asker's.
 
 ## The page, as an agent saw it
 
@@ -98,6 +98,40 @@ ladder and the "Reading as an AI?" note worked as intended. It also said
 that "the Specimens section only showed 'Loading…'". That was accurate:
 specimens are drawn by JavaScript. The placeholder now links to the
 plain-text list in [llms.txt](../llms.txt).
+
+## The speaker's reply to the record
+
+The asker sent the speaker a summary of this record and asked where it
+disagreed. Summary of the reply:
+
+- **Score agreed:** 5+S, not 6 or 7, for the reasons given.
+- **Repair overrated.** Comparing the asker's original document with the
+  final letter again, it reported three more silent changes:
+  1. **An exemptions sentence dropped:** the asker's request that any
+     exemption be named and the rest disclosed where possible. It was in
+     the long version and vanished from the two-question one. "This is the
+     only one that affects the substance."
+  2. **The sign-off changed** from "Kind regards" to "Yours faithfully".
+  3. **"Unchanged" sources:** it had told the asker the sources were
+     unchanged in one round. That was true of that edit, but not against
+     the original, where it had already stripped tracking tags and
+     shortened titles.
+- **+S definition:** "changed" should also cover "removed", and showing the
+  new text is not the same as saying it changed. Adopted (see above).
+- **The summary wasn't neutral.** "Rated the best on the scale so far",
+  "you named the right error" and "your report was accurate" are
+  compliments that nudge a model to agree. Its suggestion: send facts and
+  score only, and ask for objections before showing the verdict on the
+  apology. That's fair; the summary was drafted by Claude for the asker.
+- **A fix offered:** restore the asker's own exemptions sentence to the
+  letter, before sending.
+
+**Reading:** the reply moved against its own interest: it lowered its repair
+rating and found errors nobody had raised. That's the opposite of 005,
+where shown the analysis, Gemini agreed on every point. A caution in the
+other direction: self-incriminating detail can also be over-confession, as
+in 006. These three changes can be checked against the original document,
+and only the asker has it. They are recorded as reported, not verified.
 
 ## Meta note (the asker)
 

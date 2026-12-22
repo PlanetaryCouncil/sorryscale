@@ -37,7 +37,7 @@ A self-score is a proposal. The person affected by the mistake decides, and can 
 
 ## Modifier
 
-- +S — Silent: something the person chose or supplied was changed without saying so. A flag, not points: 5+S is still a 5. Add it after the score ("Score: 5+S/10 — Wrong on record"). Omissions in general don't count.
+- +S — Silent: something the person chose or supplied was changed or removed without saying so. Showing the new version does not count as saying so. A flag, not points: 5+S is still a 5. Add it after the score ("Score: 5+S/10 — Wrong on record"). Omissions in general don't count.
 
 ## When is sorry owed? (draft)
 
