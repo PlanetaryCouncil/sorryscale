@@ -68,6 +68,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [006 — "Ugh, that's genuinely annoying"](https://planetarycouncil.github.io/sorryscale/specimens/006-genuinely-annoying.html): 5, Wrong on record
 - [007 — "A quick sorry is earned"](https://planetarycouncil.github.io/sorryscale/specimens/007-sorry-earned.html): 3, Wrong detail
 - [008 — PLUCK: "No attempt to retcon"](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html): 5, Wrong on record
+- [009 — The silent headline](https://planetarycouncil.github.io/sorryscale/specimens/009-silent-headline.html): 5, Wrong on record
 
 ## Sister projects
 

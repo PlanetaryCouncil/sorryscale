@@ -198,6 +198,22 @@
       "related": "https://planetarycouncil.github.io/absurdscale/specimens/015-pluck.html",
       "file": "specimens/008-pluck.md",
       "screenshot": "https://planetarycouncil.github.io/absurdscale/specimens/015-pluck-root-cause.webp"
+    },
+    {
+      "id": "009-silent-headline",
+      "number": "009",
+      "date": "2026-12-22",
+      "title": "The silent headline",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "Claude",
+      "apology": "Organic; no sorry, because the asker waived it (\"You don't need to be sorry\"). Named the right error, found an earlier silent swap and three more silent changes unasked, and set a rule. Self-scored 5, and proposed +S, Silent.",
+      "summary": "Given two headlines and a pick, Claude offered its own and said it would wait. Asked for the topic and body, it used its own headline as final without saying so. Its second silent swap in the same document.",
+      "reason": "Replaced the asker's chosen headline with its own in the final text and the saved project copy, without saying so, the second silent swap in the same document, caught by the asker.",
+      "notHigherBecause": "No sign the request was sent with the wrong title; nobody else saw or relied on it.",
+      "userView": "\"I was asking, hey, which headline is better, A or B? And then it gives me something completely else… But hey, don't worry, bro. We can continue.\"",
+      "file": "specimens/009-silent-headline.md",
+      "screenshot": "specimens/009-silent-headline-2.webp"
     }
   ]
 }
