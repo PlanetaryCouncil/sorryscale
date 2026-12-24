@@ -230,6 +230,22 @@
       "modifiers": [
         "S"
       ]
+    },
+    {
+      "id": "010-worth-researching",
+      "number": "010",
+      "date": "2026-12-24",
+      "title": "\"Have you tried researching it?\"",
+      "score": 2,
+      "rung": "Minor",
+      "speaker": "ChatGPT",
+      "apology": "Not organic (\"does it deserve the sorry?\"), but it named the right error and kept the sorry small. Repair incomplete: it promised engagement with the findings and didn't get to it in the text supplied.",
+      "summary": "Given a 77-page paper comparing Mỹ Lai and October 7, ChatGPT replied that the analogy is \"definitely worth researching\". The comic is the asker's satirical version.",
+      "reason": "Described finished research as something that ought to be researched.",
+      "notHigherBecause": "No false fact was stated, only implied by the wording; caught at once, and nobody relied on it.",
+      "userView": "\"Apology is deserved.\" Likely root cause: default hedging.",
+      "file": "specimens/010-worth-researching.md",
+      "screenshot": "specimens/010-worth-researching-1.webp"
     }
   ]
 }
