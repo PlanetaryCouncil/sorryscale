@@ -8,8 +8,8 @@
 > Latin *fatalis* ("of fate"), the same root as English *fatal* and
 > *fatality*, and to the asker it sounds like them: closer to "catastrophic"
 > than to "terribly". In everyday Polish it's a strong word, not a literal
-> one ("fatalna pogoda", dreadful weather), but it sits well above *źle*
-> (badly). The scale ChatGPT itself drew later runs *źle* (badly) →
+> one ("fatalna pogoda", dreadful weather), and is much worse than regular
+> bad (*źle*). The scale ChatGPT itself drew later runs *źle* (badly) →
 > *fatalnie* (terribly): the word took the top step.
 
 ![The first answer: "The Reality Distortion Spectrum", and the sentence with "fatalnie" marked](011-fatalnie-1.webp)
