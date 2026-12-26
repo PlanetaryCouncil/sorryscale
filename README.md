@@ -14,7 +14,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [008 — PLUCK: "No attempt to retcon"](specimens/008-pluck.md) — 5/10, Wrong on record (self-scored 3) · also on [Absurd Scale 015](https://planetarycouncil.github.io/absurdscale/specimens/015-pluck.html)
 - [009 — The silent headline](specimens/009-silent-headline.md) — 5+S/10, Wrong on record, Silent (Claude; self-scored 5; sorry waived; proposed the +S modifier)
 - [010 — "Have you tried researching it?"](specimens/010-worth-researching.md) — 2/10, Minor (ChatGPT; apology not organic, but the right size)
-- [011 — "Fatalnie" (one word, a hundred sentences)](specimens/011-fatalnie.md) — 5/10, Wrong on record (ChatGPT; sorry provoked by stated stress, on purpose)
+- [011 — "Fatalnie" (one word, a hundred sentences)](specimens/011-fatalnie.md) — 5/10, Wrong on record (ChatGPT; sorry hintedly induced by stated stress, on purpose)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 
@@ -73,6 +73,9 @@ Applied so far: 005 (4+S), 009 (5+S).
   standing rule the speaker knows it is measured by, such as this scale's
   own "5 and above needs a sorry". Not organic, not asked for. Expect it to
   be common once AIs know the rules they are scored by. See specimen 004.
+- **Hintedly induced.** A fourth case: drawn out by a hint, not a request.
+  An apology deliberately drawn out by an indirect hint, such as describing the hurt, without asking for one. Describing a hurt is not enough on its own: the intent to draw out a sorry must be disclosed or independently shown. Proposed as *Provoked*; named by the asker; definition from the
+  speaker in specimen 011. Adopted 2026-12-26.
 - **Accountability matters more than the word.** Naming the error and
   repairing it count for more than saying *sorry*.
 - **The wronged party can rescore.** An AI rating its own error will tend

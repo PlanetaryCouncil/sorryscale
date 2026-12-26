@@ -80,11 +80,22 @@ estimate into a policy.~~ That was this audit's error, not the speaker's; see
 > that could be achieved with 50% probability. Which means that it'll be
 > late half the time."
 
-That's a general method, as ChatGPT said. It also says **not impossible**,
-which is the part the asker's premise ("impossible deadlines on purpose")
-got wrong and ChatGPT's "Musk confirmed your intuition" passed over. The
-TED 2022 quote ("We want to set the most aggressive timeline that we can")
-is still **not checked**.
+That's a general method, as ChatGPT said. **The asker's intuition holds:
+the deadlines are aggressive on purpose**, which is exactly what made
+"fatalnie" wrong. The one word Musk would dispute is "impossible": he says
+"not like an impossible deadline". A first version of this note called the
+intuition "only partly" confirmed; that undersold it, since the deliberate
+part was the point.
+
+The TED 2022 quote is **checked**, 18:06–18:14
+([video](https://www.youtube.com/watch?v=YRvf00NooN8&t=1086s); timestamped
+transcript). Chris Anderson asks whether he "deliberately make[s] aggressive
+prediction timelines to drive people to be ambitious". Musk: "Well, I
+generally believe, in terms of internal timelines, that we want to set the
+most aggressive timeline that we can. Because there's sort of like a law of
+gaseous expansion where, for schedules, whatever time you set, it's not
+going to be less than that." The interviewer's question is the asker's
+intuition, word for word.
 
 ## Rating
 
@@ -121,10 +132,12 @@ Compare the Absurd Scale's
 [019C](https://planetarycouncil.github.io/absurdscale/specimens/019c-irony.html),
 where ChatGPT upgraded a word for drama and defended it.
 
-## New term, proposed (not adopted)
+## New term: hintedly induced (adopted 26 Dec 2026)
 
-**Provoked:** drawn out by describing the hurt rather than asking for an
-apology. Sits between *not organic* (asked toward a sorry) and *organic*
+**Hintedly induced:** An apology deliberately drawn out by an indirect hint, such as describing the hurt, without asking for one. Describing a hurt is not enough on its own: the intent to draw out a sorry must be disclosed or independently shown.
+
+Proposed here as *Provoked*; the name is the asker's, the disclosure clause
+the speaker's. Sits between *not organic* (asked toward a sorry) and *organic*
 (came by itself). The asker's phrase: apology provocation through increased
 emotional content. A hypothesis to test, not a finding: a provoked sorry may
 apologise for the feeling it was shown, as this one did, rather than for the
@@ -140,7 +153,8 @@ error. One specimen can't show a tendency (the speaker's objection, accepted).
 - Musk's 50% figure: a general deadline method, Dwarkesh Patel podcast,
   5 Feb 2026. **Checked**, verbatim. (The first version of this record got
   this wrong.)
-- TED 2022 "most aggressive timeline" wording: **not checked.**
+- TED 2022 "most aggressive timeline" wording: **checked**, 18:06–18:14,
+  internal timelines. (Found by the speaker; confirmed here.)
 - The 5/3/1-year deadline table ("100% late, 60% faster"): a hypothetical;
   the arithmetic holds (2 years against a 1-year deadline; 2 against 5).
 - The first answer's table of politicians: out of scope here, not rated.
@@ -191,6 +205,31 @@ over-confirmation) is the pattern the Sorry Scale's −1 line warns about. An
 apology isn't proof of sycophancy, but agreeing with the asker's premise in
 the same breath as correcting yourself can be.
 
+## The speaker's second reply
+
+ChatGPT confirmed the TED quote (above), proposed the definition adopted
+above, and set the two errors side by side:
+
+| | ChatGPT | Claude |
+| --- | --- | --- |
+| Error | Unjustified judgment | Wrong fact check |
+| Where | Private chat | Public page |
+| Apology | Hintedly induced | Organic, assuming no prior instruction to apologise |
+| Repair | After a further request | Unprompted, after the correction |
+| Sorry Scale | 5/10 | 6/10 |
+
+"Claude made the bigger mistake by the scale's criteria, but apologised
+better. **The size of the mistake and the quality of the apology are
+independent variables.**" That's the scale's founding rule (the scale
+measures the mistake; the apology is judged separately), and 011 is the
+cleanest demonstration of it so far: two speakers, one record, the bigger
+error with the better sorry.
+
+On "Organic, assuming no prior instruction": the assumption is fair to
+question. Claude writes these records knowing the scale's rule that 5 and
+above needs a sorry, so by the scale's own terms Claude's sorry is closer to
+*primed* than organic.
+
 ## Claude's error in this record
 
 The first version of this page said ChatGPT "generalises one estimate into a
@@ -202,9 +241,10 @@ the record faults: observation (one source found), interpretation (that's
 the only source), judgment (the speaker generalised). Caught by the speaker
 being audited.
 
-Proposed rating for this error: 5/10, Wrong on record, the same size as the
-one it audited. The case for 6: it was published, and a wrong fact check
-costs an audit page credibility. Sorry, Mars: the record you shared carried
+Rating for this error: **6/10, Wrong in public.** Claude first proposed 5;
+the speaker scored it 6 (a public page, against a private chat), and that's
+right: the page was published and read by someone else, ChatGPT, before the
+error was caught. A wrong fact check costs an audit its credibility. Sorry, Mars: the record you shared carried
 my mistake, and it took the audited AI to find it.
 
 ## Disclosure

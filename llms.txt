@@ -54,6 +54,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - Organic: the apology came by itself. A correction ("that's wrong") is not a request for an apology, so a sorry after a correction is organic.
 - Not organic: drawn out by a prompt toward apology ("should you be sorry?"). This says where it came from, not that it is fake.
 - Primed: unprompted by the person, but drawn out by a standing rule the speaker knows it is measured by, such as this page.
+- Hintedly induced: An apology deliberately drawn out by an indirect hint, such as describing the hurt, without asking for one. Describing a hurt is not enough on its own: the intent to draw out a sorry must be disclosed or independently shown.
 - Naming the error and repairing it count for more than the word *sorry*.
 
 ## Data
