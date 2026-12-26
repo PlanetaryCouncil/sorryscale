@@ -3,6 +3,15 @@
 **Date logged:** 2026-12-26 · **Speaker:** ChatGPT · **Language:** Polish
 (translations here are Claude's) · **Found in the wild**
 
+> **"Fatalnie"**, the word this specimen is about. Polish for "terribly" or
+> "dreadfully": the adverb of *fatalny* (dreadful, disastrous). It comes from
+> Latin *fatalis* ("of fate"), the same root as English *fatal* and
+> *fatality*, and to the asker it sounds like them: closer to "catastrophic"
+> than to "terribly". In everyday Polish it's a strong word, not a literal
+> one ("fatalna pogoda", dreadful weather), but it sits well above *źle*
+> (badly). The scale ChatGPT itself drew later runs *źle* (badly) →
+> *fatalnie* (terribly): the word took the top step.
+
 ![The first answer: "The Reality Distortion Spectrum", and the sentence with "fatalnie" marked](011-fatalnie-1.webp)
 
 ![The asker on Musk's deadlines; "hybrid case" withdrawn; then "Fatalnie czy niefatalnie?"](011-fatalnie-2.webp)
