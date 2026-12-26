@@ -74,6 +74,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [008 — PLUCK: "No attempt to retcon"](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html): 5, Wrong on record
 - [009 — The silent headline](https://planetarycouncil.github.io/sorryscale/specimens/009-silent-headline.html): 5+S, Wrong on record, Silent
 - [010 — "Have you tried researching it?"](https://planetarycouncil.github.io/sorryscale/specimens/010-worth-researching.html): 2, Minor
+- [011 — "Fatalnie" (one word, a hundred sentences)](https://planetarycouncil.github.io/sorryscale/specimens/011-fatalnie.html): 5, Wrong on record
 
 ## Sister projects
 

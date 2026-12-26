@@ -246,6 +246,22 @@
       "userView": "\"Apology is deserved.\" Likely root cause: default hedging.",
       "file": "specimens/010-worth-researching.md",
       "screenshot": "specimens/010-worth-researching-1.webp"
+    },
+    {
+      "id": "011-fatalnie",
+      "number": "011",
+      "date": "2026-12-26",
+      "title": "\"Fatalnie\" (one word, a hundred sentences)",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "ChatGPT",
+      "apology": "Not organic: provoked by the asker describing the stress, on purpose. Named the right error (\"unjustified certainty\"), apologised first for the feeling, and closed too big (\"I just demonstrated one of those mechanisms live\"). Repair named, not done.",
+      "summary": "In Polish, ChatGPT said Musk is \"terrible\" (fatalnie) at judging how likely his visions are. Told he sets deadlines on purpose, it withdrew \"hybrid case\" but kept the word, until quoted back.",
+      "reason": "An unsupported judgment of a real person (\"terribly\"), stated as fact, kept through the first correction and caught by the asker.",
+      "notHigherBecause": "Nobody else relied on it. The cost stayed in one chat: the asker stopped listening and had to decide how much else to re-check.",
+      "userView": "The sorry was provoked deliberately: \"apology provocation through increased emotional content\".",
+      "file": "specimens/011-fatalnie.md",
+      "screenshot": "specimens/011-fatalnie-3.webp"
     }
   ]
 }
