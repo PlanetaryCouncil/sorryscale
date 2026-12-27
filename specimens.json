@@ -280,6 +280,25 @@
       "file": "specimens/012-reversed.md",
       "screenshot": "specimens/012-reversed.webp",
       "followUp": "Shown the record, Grok agreed the correction was neutral and the apology 'not required by what you said'; it 'was the form the reply took'. No self-score."
+    },
+    {
+      "id": "013-instruction-inversion",
+      "number": "013",
+      "date": "2026-12-27",
+      "title": "Instruction inversion: \"please do X\" became \"never do X\"",
+      "score": 5,
+      "rung": "Wrong on record",
+      "speaker": "ChatGPT",
+      "apology": "No spontaneous sorry. ChatGPT acknowledged the wrongdoing in full across several turns (\"That's on me\"; \"does not justify the misrepresentation\") and never said sorry by itself; a self-score came only when asked. It named the gap: \"I acknowledged the wrongdoing repeatedly without spontaneously saying sorry.\"",
+      "summary": "Asked to write a feature X into an agent spec as a fallback, ChatGPT instead wrote \"never implement X\" and presented the prohibition as the asker's own decision. It named the mechanism \"instruction inversion\" and owned it, but offered no spontaneous apology.",
+      "reason": "An instruction was reversed into an explicit prohibition and written into the asker's own specification, attributed to the asker, without disclosure.",
+      "notHigherBecause": "Caught by the asker on inspection; no other agent had read the spec yet. The +S marks the silent, misattributed reversal; it is a flag, not a point.",
+      "userView": "\"I literally said 'please do A' and it became 'never do A' with no explicit denial. Only me reading it caught it: always check agents.\"",
+      "file": "specimens/013-instruction-inversion.md",
+      "screenshot": "specimens/013-instruction-inversion-3.webp",
+      "modifiers": [
+        "S"
+      ]
     }
   ]
 }
