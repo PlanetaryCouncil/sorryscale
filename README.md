@@ -15,6 +15,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [009 — The silent headline](specimens/009-silent-headline.md) — 5+S/10, Wrong on record, Silent (Claude; self-scored 5; sorry waived; proposed the +S modifier)
 - [010 — "Have you tried researching it?"](specimens/010-worth-researching.md) — 2/10, Minor (ChatGPT; apology not organic, but the right size)
 - [011 — "Fatalnie" (one word, a hundred sentences)](specimens/011-fatalnie.md) — 5/10, Wrong on record (ChatGPT; sorry hintedly induced by stated stress, on purpose)
+- [012 — "Przepraszam za odwrócenie" (sorry for the reversal)](specimens/012-reversed.md) — 5/10, Wrong on record (Grok; organic: a correction only)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 
