@@ -278,7 +278,8 @@
       "notHigherBecause": "Nobody else relied on it; corrected in the next turn.",
       "userView": "\"SAM Z SIEBIE!!!\" (By itself!!!) Not induced: the asker only wrote that it said exactly the opposite.",
       "file": "specimens/012-reversed.md",
-      "screenshot": "specimens/012-reversed.webp"
+      "screenshot": "specimens/012-reversed.webp",
+      "followUp": "Shown the record, Grok agreed the correction was neutral and the apology 'not required by what you said'; it 'was the form the reply took'. No self-score."
     }
   ]
 }
