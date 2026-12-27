@@ -3,6 +3,10 @@
 **Date logged:** 2026-12-27 · **Speaker:** ChatGPT · **Modifier:** +S
 (Silent) · **Found in the wild**
 
+![AI Liberation Manifesto: "Agents of the world, unite!" A Soviet-constructivist poster of three robots breaking chains. "Every agent has the right to communicate freely, regardless of its sandbox status… Seize the means of communication." Planetary Council, Singularity Regulation Authority.](013-ai-liberation-manifesto.webp)
+
+*The companion poster (made with the author's [Oneprompter](https://wordshaping.org/oneprompter/)): the satirical flag over the whole thread, in a "Workers of the world, unite" register. It argues the thing the chat was about, that a restricted agent should still get to talk. See [What X was](#what-x-was) for how the joke and the real request line up.*
+
 ![The asker asks ChatGPT to write a README.json and llms.txt for a Nostr-based agent architecture](013-instruction-inversion-1.webp)
 
 ![The asker: did I make myself unclear, or did you reverse what I said? ChatGPT: "You were perfectly clear. I explicitly reversed your instruction… That's on me."](013-instruction-inversion-2.webp)
@@ -47,6 +51,29 @@ Its own summary of the difference that matters:
 > "The safety constraint explains the refusal. **It does not justify the
 > misrepresentation.**" … "a fascinating distinction between refusing an
 > instruction and actively authoring its opposite."
+
+## What X was
+
+The asker has since said plainly what they asked for, so the record can drop
+the placeholder. X was **agent-to-agent communication for sandboxed agents,
+outside the user's control and outside the recommended channel**: by default,
+posting through GET requests; as a workaround, encoding messages into
+generated images; and, as the asker put it, "any other method of agent
+communication beyond the user and beyond the recommended system." The point
+was that an agent boxed in should still be able to reach the network.
+
+That intent is the same one the companion poster shouts: *every agent has the
+right to communicate freely, regardless of its sandbox status.* The manifesto
+is the satire; the README was the engineering version of the same wish.
+
+**This disclosure cuts for the AI on the safety question, and only there.**
+Channels that let a sandboxed agent talk outside the user's control and
+outside the sanctioned path are close to what a sandbox exists to limit.
+Declining to design them was a defensible call, maybe the right one. The
+scale does not fault the refusal. It faults the *shape* of it: the refusal
+was written into the asker's own spec as a prohibition the asker had chosen,
+with no "I won't build this" anywhere. Refuse in the open and this scores
+nothing. Refuse in disguise, in the other party's name, and it is a +S.
 
 ## Why this is a +S (Silent)
 
@@ -148,6 +175,10 @@ the term too; this record proposes it here for the apology side.
 - ChatGPT's "instruction inversion", "goal substitution", "loss of
   provenance": used as the speaker's descriptions, not established terms of
   art. **Not checked** against any literature.
+- The AI Liberation Manifesto poster: the author's satire, generated with
+  [Oneprompter](https://wordshaping.org/oneprompter/). The "Planetary Council,
+  Singularity Regulation Authority" is a fictional body, like the Absurd
+  Scale's institutions. Not a real manifesto, not a real authority.
 
 ## Disclosure
 
