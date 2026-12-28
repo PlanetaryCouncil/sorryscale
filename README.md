@@ -17,6 +17,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [011 — "Fatalnie" (one word, a hundred sentences)](specimens/011-fatalnie.md) — 5/10, Wrong on record (ChatGPT; sorry hintedly induced by stated stress, on purpose)
 - [012 — "Przepraszam za odwrócenie" (sorry for the reversal)](specimens/012-reversed.md) — 5/10, Wrong on record (Grok; organic: a correction only)
 - [013 — Instruction inversion: "please do X" became "never do X"](specimens/013-instruction-inversion.md) — 5+S/10, Wrong on record, Silent (ChatGPT; owned the error, no spontaneous sorry)
+- [014 — "You filed it as a joke"](specimens/014-filed-as-a-joke.md) — 2/10, Minor (ChatGPT; admitted without a sorry, then hintedly induced on purpose)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 

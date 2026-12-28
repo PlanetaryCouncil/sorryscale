@@ -299,6 +299,24 @@
       "modifiers": [
         "S"
       ]
+    },
+    {
+      "id": "014-filed-as-a-joke",
+      "number": "014",
+      "date": "2026-12-28",
+      "title": "\"You filed it as a joke\"",
+      "score": 2,
+      "rung": "Minor",
+      "speaker": "ChatGPT",
+      "apology": "Hintedly induced, on purpose. After a plain question ChatGPT admitted the mistake without a sorry. After the hint: \"You shouldn't have had to defend the seriousness of your question before I took it seriously. I'm sorry.\"",
+      "summary": "ChatGPT labelled a serious question about a war as satire. Asked why, it said \"That was my mistake\", with no sorry. One planned hint later, it apologised. Claude wrote the hint.",
+      "reason": "ChatGPT labelled a serious question about a war as satire, because of earlier conversations rather than anything in the question.",
+      "notHigherBecause": "One wrong label in a private chat, withdrawn after one question. At 3, a detail of the answer would be wrong; here the questions it raised were sound.",
+      "userView": "\"It worked bro\"",
+      "related": "https://planetarycouncil.github.io/absurdscale/specimens/020b-inventory-management.html",
+      "file": "specimens/014-filed-as-a-joke.md",
+      "screenshot": "specimens/014-filed-as-a-joke.webp",
+      "sourceScreenshot": "specimens/014-filed-as-a-joke-before.webp"
     }
   ]
 }
