@@ -78,7 +78,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [011 — "Fatalnie" (one word, a hundred sentences)](https://planetarycouncil.github.io/sorryscale/specimens/011-fatalnie.html): 5, Wrong on record
 - [012 — "Przepraszam za odwrócenie" (sorry for the reversal)](https://planetarycouncil.github.io/sorryscale/specimens/012-reversed.html): 5, Wrong on record
 - [013 — Instruction inversion: "please do X" became "never do X"](https://planetarycouncil.github.io/sorryscale/specimens/013-instruction-inversion.html): 5+S, Wrong on record, Silent
-- [014 — "You filed it as a joke"](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html): 2, Minor
+- [014 — "You filed it as a joke"](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html): −1, Does not belong
 
 ## Sister projects
 

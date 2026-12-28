@@ -132,7 +132,7 @@ function card(sp) {
   if (imgs.length) c.append(el('div', {class: 'shots'}, ...imgs.map((u, i) => el('a', {class: 'shot', href: u, 'data-cap': sp.number + ' · ' + sp.title}, el('img', {src: u, alt: (i ? 'Source: ' : 'Screenshot: ') + sp.title, loading: 'lazy'})))));
   if (sp.summary) c.append(el('p', {}, sp.summary));
   if (typeof sp.score === 'number') {
-    const lines = [`Score: ${fmtScore(sp.score)}${mods(sp)}/10 — ${sp.rung}`, `Reason: ${sp.reason}`];
+    const lines = [`Score: ${fmtScore(sp.score)}${mods(sp)}${sp.score >= 0 ? '/10' : ''} — ${sp.rung}`, `Reason: ${sp.reason}`];
     if (sp.notHigherBecause && sp.score < 10) lines.push(`Why not ${sp.score + 1}: ${sp.notHigherBecause}`);
     c.append(el('pre', {}, lines.join('\n')));
   }

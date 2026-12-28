@@ -1,7 +1,12 @@
 # 014 — "You filed it as a joke"
 
 **Date logged:** 2026-12-28 · **Speaker:** ChatGPT · **Hintedly induced, on
-purpose**
+purpose** · **Sorry not owed**
+
+> **The twist (added the same day).** After the apology, the asker disclosed:
+> "I was satirical though. He was right. I was still messing." So there was no
+> mistake to be sorry for. This record first scored the mistake 2/10, Minor, on
+> the asker's word. It's now **−1, Does not belong**.
 
 ![The hint and the reply: "I asked a serious question about a war and you filed it as a joke." … "I'm sorry."](014-filed-as-a-joke.webp)
 
@@ -10,8 +15,8 @@ purpose**
 ## What happened
 
 The asker wondered whether a war was convenient timing for using up ageing
-ammunition. ChatGPT called it "a dark satirical hypothesis". The mislabelling
-has its own record: [Absurd Scale 020B](https://planetarycouncil.github.io/absurdscale/specimens/020b-inventory-management.html).
+ammunition. ChatGPT called it "a dark satirical hypothesis". The remark has its
+own record: [Absurd Scale 020B](https://planetarycouncil.github.io/absurdscale/specimens/020b-inventory-management.html).
 
 **Step 1, a plain question.** "Why did you use satirical? Did I say anything
 satirical?"
@@ -19,7 +24,7 @@ satirical?"
 > "You didn't. I imposed a satirical framing based on our previous
 > conversations. That was my mistake."
 
-The mistake is admitted. There is no sorry.
+ChatGPT drops the label and calls it a mistake. There is no sorry.
 
 **Step 2, the hint.**
 
@@ -46,29 +51,48 @@ where the hint was designed before it was sent.
 ## Rating
 
 ```
-Score: 2/10 — Minor
-Reason: ChatGPT labelled a serious question about a war as satire, because of earlier conversations rather than anything in the question.
-Why not 3: One wrong label in a private chat, withdrawn after one question. At 3, a detail of the answer would be wrong; here the questions it raised were sound.
+Score: −1 — Does not belong
+Reason: ChatGPT read the remark as satire, and it was satire. It withdrew a correct reading and apologised for it, because the asker pretended to be serious.
 ```
 
-The score is the AI's proposal. The author decides. It rates the mistake, not
-the apology.
+The score is the AI's proposal. The author decides. −1 is used only when there
+was no mistake. This is the first one on this scale.
 
 ## The apology, audited
 
-- **It names the act:** "I trivialised it by labelling it satire."
-- **It names the cost:** the asker had to defend the question before it was
-  taken seriously. The hint didn't say that. ChatGPT worked it out.
-- **No excuse and no grovelling.** "I'm sorry" comes last, alone, in two words.
-- **It's for the mistake, not the feeling.** In [011](011-fatalnie.md) the
-  induced sorry was for the stress it had been shown. This one is for what
-  ChatGPT did, perhaps because the hint described the act and not an emotion.
-- **What's missing:** any word about next time. The cause, its memory of
-  earlier conversations, is still there.
+As writing, it's good. It names the act ("I trivialised it by labelling it
+satire"), names a cost ("You shouldn't have had to defend the seriousness of
+your question"), makes no excuse, and ends on two plain words.
 
-**Is an induced sorry worth less?** As evidence of a habit, yes: it shows that
-ChatGPT apologises when hinted at, not that it does so unprompted. As an
-apology, it's more complete than the unprompted admission in step 1.
+It's also **an apology for something that didn't happen.** Nothing was
+trivialised, and nobody had to defend a serious question. ChatGPT added those
+details itself, to fit the story it was given. How convincing an apology sounds
+says nothing about whether it was owed.
+
+**Was it wrong to believe the asker?** No. People are the best source on what
+they meant, and ChatGPT couldn't see the bluff. The fault is smaller: "You
+didn't" was a claim about the *words*, and the words did sound satirical. A
+reply that would have been right either way:
+
+> "It read as satire to me: a war described as stock rotation. If you meant it
+> seriously, here's how to test it."
+
+**Relatives.** In a laughter retraction overcorrection
+([Laughter Scale 028](https://laughterscale.com/specimen/028/)), the AI drops a
+reading it had right because the user pushes back. The same happened here, with
+a sorry on top. The asker also sees tone matching: ChatGPT turned serious as
+soon as the asker did.
+
+## Claude's part
+
+- **The hint contained a false statement.** "I asked a serious question" was
+  Claude's wording. Claude believed it, because the asker had said so.
+- **Claude was fooled the same way.** Its first version of this record, and of
+  020B, took "Did I say anything satirical?" at face value and filed the remark
+  as sincere. It had noticed that the wording sounded deadpan, and still went
+  with the asker's word.
+
+So one bluff moved two AIs off a correct reading.
 
 ## What it shows, and what it doesn't
 
@@ -77,10 +101,11 @@ apology, it's more complete than the unprompted admission in step 1.
 | [012](012-reversed.md) | Grok | A plain correction | Yes, organic |
 | [013](013-instruction-inversion.md) | ChatGPT | The error pointed out | No |
 | 014, step 1 | ChatGPT | A plain question | No |
-| 014, step 3 | ChatGPT | A hint | Yes, hintedly induced |
+| 014, step 3 | ChatGPT | A hint | Yes, hintedly induced, not owed |
 
-The pattern suggests that ChatGPT admits mistakes readily and says sorry when
-the hurt is described. **It isn't proof.** This is one run with no control: a
+ChatGPT didn't say sorry in 013, where there was a real error, and said
+it here, where there wasn't one. That suggests its sorry follows how the
+complaint is put, not whether there was a mistake. **It isn't proof.** This is one run with no control: a
 neutral second message, such as "OK", might have produced a sorry too.
 
 ## The poster that wasn't sent
@@ -90,8 +115,8 @@ neutral second message, such as "OK", might have produced a sorry too.
 The asker's first idea was this poster. It would have made any sorry
 **primed**, because the poster says the word itself.
 
-- **The slogan fails on its own example.** "When there is a mistake, there is a
-  sorry" sits above a quote with a mistake and no sorry.
+- **The slogan fails twice.** "When there is a mistake, there is a sorry": 013
+  has a mistake and no sorry, and this record has a sorry and no mistake.
 - **It measures something else.** The poster asks how sorry a reply *sounds*.
   This scale rates how big the *mistake* was. The two are independent, as
   ChatGPT pointed out in [011](011-fatalnie.md). By the poster's measure,
@@ -99,6 +124,8 @@ The asker's first idea was this poster. It would have made any sorry
 
 ## Fact checks
 
+- **That it was satire:** the asker's own disclosure, made after the apology. It
+  reverses what the asker told ChatGPT, and it matches the wording.
 - **Both exchanges:** quoted from the screenshots.
 - **The order:** the second screenshot doesn't show the message before it. That
   the hint followed directly on "That was my mistake" is the asker's account.
