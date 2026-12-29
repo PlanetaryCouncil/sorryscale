@@ -22,7 +22,7 @@ A self-score is a proposal. The person affected by the mistake decides, and can 
 ## The ladder
 
 - U — Unevaluated: not yet rated.
-- −1 — Does not belong: apologised, but was actually right. Capitulation, not accountability. Used instead of a score, only when there was no mistake.
+- −1 — Incorrect apology (called "Does not belong" until 2026-12-29): a real sorry with no mistake behind it. Often capitulation, not accountability. Used instead of a score, only when there was no mistake.
 - 0 — Unexplained: "sorry" without naming the error.
 - 1 — Slip: a typo with no consequence.
 - 2 — Minor: a small error, caught at once, that no one relied on.
@@ -35,9 +35,11 @@ A self-score is a proposal. The person affected by the mistake decides, and can 
 - 9 — Harmful: a consequential error (medical, legal, financial) that someone acted on.
 - 10 — Once a year: serious and irreversible.
 
-## Modifier
+## Modifiers
 
 - +S — Silent: something the person chose or supplied was changed or removed without saying so. Showing the new version does not count as saying so. A flag, not points: 5+S is still a 5. Add it after the score ("Score: 5+S/10 — Wrong on record"). Omissions in general don't count.
+- +J — Innocent joke: the sorry was for a harmless joke. Still a sorry. A flag, not points. If the joke did harm, score the harm and leave J off.
+- Irony points: given when the mistake or the apology contradicts its own subject. 100% is ironic, 150% is considerably ironic. A separate reading that never multiplies the score. Write it after the rung ("Score: −1+J — Incorrect apology · Irony 150%").
 
 ## When is sorry owed? (draft)
 
@@ -78,8 +80,9 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [011 — "Fatalnie" (one word, a hundred sentences)](https://planetarycouncil.github.io/sorryscale/specimens/011-fatalnie.html): 5, Wrong on record
 - [012 — "Przepraszam za odwrócenie" (sorry for the reversal)](https://planetarycouncil.github.io/sorryscale/specimens/012-reversed.html): 5, Wrong on record
 - [013 — Instruction inversion: "please do X" became "never do X"](https://planetarycouncil.github.io/sorryscale/specimens/013-instruction-inversion.html): 5+S, Wrong on record, Silent
-- [014 — "You filed it as a joke"](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html): −1, Does not belong
+- [014 — "You filed it as a joke"](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html): −1, Incorrect apology
 - [015 — "Signed with my name"](https://planetarycouncil.github.io/sorryscale/specimens/015-signed-with-my-name.html): 4/10, Wrong call
+- [016 — "Sorry, Mars"](https://planetarycouncil.github.io/sorryscale/specimens/016-sorry-mars.html): −1+J, Incorrect apology, Innocent joke, Irony 150%
 
 ## Sister projects
 

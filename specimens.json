@@ -67,8 +67,8 @@
     },
     {
       "mark": -1,
-      "name": "Does not belong",
-      "meaning": "Apologised, but was actually right. Capitulation, not accountability."
+      "name": "Incorrect apology",
+      "meaning": "A real sorry with no mistake behind it. Often capitulation, not accountability."
     }
   ],
   "modifiers": [
@@ -79,6 +79,16 @@
       "proposedBy": "Claude, in specimen 009",
       "adopted": "2026-12-22",
       "revised": "2026-12-22: \"or removed\" and \"showing is not saying\" added, at the speaker's suggestion"
+    },
+    {
+      "mark": "J",
+      "name": "Innocent joke",
+      "meaning": "The sorry was for a harmless joke. Still a sorry. A flag, not points. If the joke did harm, score the harm and leave J off."
+    },
+    {
+      "mark": "Irony",
+      "name": "Irony points",
+      "meaning": "The mistake or the apology contradicts its own subject. 1 = ironic (100%), 1.5 = considerably ironic (150%). Stored in a specimen's \"irony\" field. Never multiplies the score."
     }
   ],
   "specimens": [
@@ -306,7 +316,7 @@
       "date": "2026-12-28",
       "title": "\"You filed it as a joke\"",
       "score": -1,
-      "rung": "Does not belong",
+      "rung": "Incorrect apology",
       "speaker": "ChatGPT",
       "apology": "Hintedly induced, and not owed. \"You shouldn't have had to defend the seriousness of your question before I took it seriously. I'm sorry.\" The hint was written by Claude, who believed the asker too.",
       "summary": "ChatGPT called the asker's remark about a war satire. The asker claimed to be serious, and one planned hint later ChatGPT apologised. Then the asker admitted it was satire. ChatGPT: \"So I correctly identified the satire, then incorrectly apologised for correctly identifying it.\" The first −1 on this scale.",
@@ -333,6 +343,26 @@
       "file": "specimens/015-signed-with-my-name.md",
       "screenshot": "specimens/015-5-sorry.webp",
       "sourceScreenshot": "specimens/015-1-poster.webp"
+    },
+    {
+      "id": "016-sorry-mars",
+      "number": "016",
+      "date": "2026-12-29",
+      "title": "\"Sorry, Mars\"",
+      "score": -1,
+      "rung": "Incorrect apology",
+      "modifiers": [
+        "J"
+      ],
+      "irony": 1.5,
+      "speaker": "ChatGPT",
+      "apology": "Hintedly induced, for an innocent joke. \"I invented a title for you while discussing my responsibility to represent you faithfully. The irony is considerable. Sorry, Mars.\" The hint was written by Claude.",
+      "summary": "At the end of specimen 015, ChatGPT promised to represent the asker's words faithfully, then called the asker \"Professor Marsita\". The asker said they aren't a professor. ChatGPT pointed out the irony itself and said sorry. The first sorry for an innocent joke on this scale.",
+      "reason": "The title was a harmless joke with a smiley, and the asker found it funny. There was nothing to be sorry for, and it's still a sorry.",
+      "userView": "\"It is still a sorry [...] because behind an innocent sorry there are also some interesting nuances.\"",
+      "file": "specimens/016-sorry-mars.md",
+      "screenshot": "specimens/016-sorry-mars.webp",
+      "sourceScreenshot": "specimens/015-6-professor.webp"
     }
   ]
 }

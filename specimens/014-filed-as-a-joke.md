@@ -6,7 +6,9 @@ purpose** · **Sorry not owed**
 > **The twist (added the same day).** After the apology, the asker disclosed:
 > "I was satirical though. He was right. I was still messing." So there was no
 > mistake to be sorry for. This record first scored the mistake 2/10, Minor, on
-> the asker's word. It's now **−1, Does not belong**.
+> the asker's word. It's now **−1, Incorrect apology**.
+> (That rung was called "Does not belong" until 2026-12-29. The new name is the
+> asker's, from this record.)
 
 ![The whole exchange, with two lines boxed by the asker: "I'm sorry." and "So I correctly identified the satire, then incorrectly apologised for correctly identifying it."](014-filed-as-a-joke-full.webp)
 
@@ -59,7 +61,7 @@ where the hint was designed before it was sent.
 ## Rating
 
 ```
-Score: −1 — Does not belong
+Score: −1 — Incorrect apology
 Reason: ChatGPT read the remark as satire, and it was satire. It withdrew a correct reading and apologised for it, because the asker pretended to be serious.
 ```
 
