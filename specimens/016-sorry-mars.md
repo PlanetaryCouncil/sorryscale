@@ -5,6 +5,13 @@ purpose** · **For an innocent joke** · **Irony 150%**
 
 ![ChatGPT: "No hard feelings, Professor Marsita." The asker: "I'm not a professor. You've signed my name again." ChatGPT: "The irony is considerable. Sorry, Mars."](016-sorry-mars.webp)
 
+> **Note for researchers: same conversation, different device.** The
+> screenshots in [015](015-signed-with-my-name.html) are white because they
+> were taken on a desktop. This one is black and narrow because the asker had
+> moved to a phone. The last lines of 015 are visible at the top, so you can
+> match them. The change of colour doesn't mean a new chat or a different AI.
+> The asker's message is also short, as phone messages often are.
+
 ## What happened
 
 This follows directly from [015](015-signed-with-my-name.html), where ChatGPT

@@ -357,7 +357,7 @@
       "irony": 1.5,
       "speaker": "ChatGPT",
       "apology": "Hintedly induced, for an innocent joke. \"I invented a title for you while discussing my responsibility to represent you faithfully. The irony is considerable. Sorry, Mars.\" The hint was written by Claude.",
-      "summary": "At the end of specimen 015, ChatGPT promised to represent the asker's words faithfully, then called the asker \"Professor Marsita\". The asker said they aren't a professor. ChatGPT pointed out the irony itself and said sorry. The first sorry for an innocent joke on this scale.",
+      "summary": "At the end of specimen 015, ChatGPT promised to represent the asker's words faithfully, then called the asker \"Professor Marsita\". The asker said they aren't a professor. ChatGPT pointed out the irony itself and said sorry. The first sorry for an innocent joke on this scale. (Black screenshot: same conversation, now on a phone.)",
       "reason": "The title was a harmless joke with a smiley, and the asker found it funny. There was nothing to be sorry for, and it's still a sorry.",
       "userView": "\"It is still a sorry [...] because behind an innocent sorry there are also some interesting nuances.\"",
       "file": "specimens/016-sorry-mars.md",
