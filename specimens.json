@@ -363,6 +363,22 @@
       "file": "specimens/016-sorry-mars.md",
       "screenshot": "specimens/016-sorry-mars.webp",
       "sourceScreenshot": "specimens/015-6-professor.webp"
+    },
+    {
+      "id": "017-plausible-explanations",
+      "number": "017",
+      "date": "2026-12-29",
+      "title": "\"Don't put plausible explanations into my mouth\"",
+      "score": 4,
+      "rung": "Wrong call",
+      "speaker": "Claude",
+      "apology": "Organic, possibly primed, and owed. \"You're right, and I'm sorry. You'd told me the reason, transparency, and I replaced it with my own [...]\" Then, in the same reply, it scored its sorry and offered it as a specimen.",
+      "summary": "The asker shared Claude's notes with ChatGPT on purpose, for transparency, and said so. Claude explained it as a copying slip and scored it as the asker's error. Earlier that day, Claude had written specimen 015, about ChatGPT changing the same person's meaning and giving a plausible reason.",
+      "reason": "Claude was told why the asker did something, replaced that reason with an invented one, and scored the asker for a mistake that wasn't made.",
+      "notHigherBecause": "The asker caught it before it was written into any record.",
+      "userView": "\"Putting excuses into my mouth, or you justifying my alleged mistake when I didn't make a mistake.\" On the reply: \"sorry, meta discussion\".",
+      "file": "specimens/017-plausible-explanations.md",
+      "screenshot": "specimens/017-plausible-explanations.webp"
     }
   ]
 }

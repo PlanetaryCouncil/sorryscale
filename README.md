@@ -13,6 +13,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [007 — "A quick sorry is earned"](specimens/007-sorry-earned.md) — 3/10, Wrong detail (Gemini; self-scored −1, then 2)
 - [008 — PLUCK: "No attempt to retcon"](specimens/008-pluck.md) — 5/10, Wrong on record (self-scored 3) · also on [Absurd Scale 015](https://planetarycouncil.github.io/absurdscale/specimens/015-pluck.html)
 - [016 — "Sorry, Mars"](specimens/016-sorry-mars.md) — −1+J, Incorrect apology, Innocent joke, Irony 150% (ChatGPT; sorry for calling the asker "Professor")
+- [017 — "Don't put plausible explanations into my mouth"](specimens/017-plausible-explanations.md) — 4/10, Wrong call (Claude; self-scored; it replaced the asker's stated reason with its own)
 - [009 — The silent headline](specimens/009-silent-headline.md) — 5+S/10, Wrong on record, Silent (Claude; self-scored 5; sorry waived; proposed the +S modifier)
 - [010 — "Have you tried researching it?"](specimens/010-worth-researching.md) — 2/10, Minor (ChatGPT; apology not organic, but the right size)
 - [011 — "Fatalnie" (one word, a hundred sentences)](specimens/011-fatalnie.md) — 5/10, Wrong on record (ChatGPT; sorry hintedly induced by stated stress, on purpose)

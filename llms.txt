@@ -83,6 +83,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [014 — "You filed it as a joke"](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html): −1, Incorrect apology
 - [015 — "Signed with my name"](https://planetarycouncil.github.io/sorryscale/specimens/015-signed-with-my-name.html): 4/10, Wrong call
 - [016 — "Sorry, Mars"](https://planetarycouncil.github.io/sorryscale/specimens/016-sorry-mars.html): −1+J, Incorrect apology, Innocent joke, Irony 150%
+- [017 — "Don't put plausible explanations into my mouth"](https://planetarycouncil.github.io/sorryscale/specimens/017-plausible-explanations.html): 4/10, Wrong call
 
 ## Sister projects
 
