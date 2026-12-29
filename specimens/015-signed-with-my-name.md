@@ -118,6 +118,25 @@ The asker's corrected label is **a quarter organic**. That is a judgement, not
 a measurement. The score stays at 4, because it rates the mistake, not how the
 sorry was obtained.
 
+## ChatGPT's own verdict: "Professor Marsita"
+
+Told about the teasing and the quarter-organic label, ChatGPT kept its apology:
+
+> "**And knowing you were teasing me doesn't make the original mistake
+> disappear.** No hard feelings, Professor Marsita. 😄"
+
+![ChatGPT reassesses Sorry 015: warranted, plausibly emotionally prompted, still valid](015-6-professor.webp)
+
+- **The sorry survived the disclosure.** In [014](014-filed-as-a-joke.html) it
+  didn't, because there had been no mistake. That is the difference between a
+  sorry that is owed and one that isn't.
+- **It didn't invent a cause this time.** "I can observe that sequence. I
+  cannot reliably establish causation." The asker's message isn't in the
+  screenshot, so that answer may echo what it was shown.
+- **The title is ChatGPT's.** The asker isn't a professor. It reads as a joke.
+  Still, the specimen began with ChatGPT adding words to the asker's name, and
+  it ends the same way.
+
 ## Checked and not checked
 
 - **Checked, from the screenshots:** all quotes, the signature, the change from
