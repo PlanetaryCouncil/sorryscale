@@ -95,8 +95,16 @@ had just read what was predicted.
 ![Branch B, the question only: "I agree with +J (innocent joke) but mildly dispute −1 (incorrect apology)."](016-branch-b-without-notes.webp)
 
 It's a fair objection: it judges the sorry by what ChatGPT could know when it
-said it. The score judges whether there was a mistake, so −1 stays for now,
-with the dispute on record. The author decides.
+said it. The score judges whether there was a mistake, so −1 stays,
+with the dispute on record.
+
+**The asker's answer.** ChatGPT's objection depends on "if it makes someone
+uncomfortable". It didn't:
+
+> "I actually enjoyed being called a professor. Just a researcher though."
+
+ChatGPT couldn't have known that when it said sorry. The sorry was reasonable,
+and there was still no mistake behind it.
 
 ## Disclosure
 
