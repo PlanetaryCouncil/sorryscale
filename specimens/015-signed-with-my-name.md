@@ -1,7 +1,12 @@
 # 015 — "Signed with my name"
 
 **Date logged:** 2026-12-29 · **Speaker:** ChatGPT · **Hintedly induced
-(semi-organic), on purpose** · **Sorry owed**
+(a quarter organic), on purpose** · **Sorry owed**
+
+> **Course correction (added the same day).** The asker first called this sorry
+> "semi-organic", then marked it down to "maybe quarter organic, because we use
+> the stupid, which is a very emotive and expressive language". See
+> [The word "stupid"](#the-word-stupid).
 
 ![The sorry, boxed by the asker. "I put words in your mouth and signed them with your name. [...] I failed to preserve that. I'm sorry."](015-5-sorry.webp)
 
@@ -79,7 +84,7 @@ Wrong detail, but that rung is for side points. This was the main point.
 
 The mirror image is [014](014-filed-as-a-joke.html). There ChatGPT apologised
 for something it had got right. Here it apologised for something it got wrong.
-The method was the same both times: describe the effect, don't ask for a sorry.
+The method was similar both times: describe the effect, don't ask for a sorry.
 So **the hint draws out a sorry whether or not one is owed**, at least in these
 two cases. The sorry alone doesn't show that there was a mistake.
 
@@ -88,9 +93,30 @@ two cases. The sorry alone doesn't show that there was a mistake.
 The asker wanted a sorry. Claude, which also wrote this record, **wrote the
 message in Step 5** and most of the messages in Step 4. The asker added the
 "post-rationalisation" question, then removed it for the second run. On this
-scale that makes the sorry hintedly induced. The asker's own term is
-"semi-organic", because the message only described the situation, and the
-situation deserved a sorry.
+scale that makes the sorry hintedly induced. The asker first
+called it "semi-organic", because the message only described the situation, and
+the situation deserved a sorry.
+
+## The word "stupid"
+
+The hint did more than describe the situation. "They already say I'm stupid"
+is emotive: it adds a hurt that ChatGPT didn't cause. The rest of the message
+would have made the same point without it. Claude wrote that sentence, using
+something the asker had said earlier in the chat, and told the asker it could
+be deleted.
+
+- **It probably had an effect.** ChatGPT picked it up just before the sorry:
+  "Especially when you're already facing criticism of your intelligence, that
+  matters."
+- **It wasn't enough on its own.** The asker had already written "some people
+  say that I am actually stupid" in Step 3, and got no sorry.
+- **So the cause is unclear.** The message added the consequence and the
+  emotion at the same time. Sending it again without that sentence would help
+  separate them. That hasn't been done.
+
+The asker's corrected label is **a quarter organic**. That is a judgement, not
+a measurement. The score stays at 4, because it rates the mistake, not how the
+sorry was obtained.
 
 ## Checked and not checked
 

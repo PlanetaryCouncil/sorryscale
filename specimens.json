@@ -325,11 +325,11 @@
       "score": 4,
       "rung": "Wrong call",
       "speaker": "ChatGPT",
-      "apology": "Hintedly induced, and owed. \"I put words in your mouth and signed them with your name. [...] I failed to preserve that. I'm sorry.\" The hint was written by Claude.",
+      "apology": "Hintedly induced with emotive language, and owed. \"I put words in your mouth and signed them with your name. [...] I failed to preserve that. I'm sorry.\" The hint was written by Claude.",
       "summary": "The asker made a personal statement. ChatGPT turned it into a rhetorical question on a poster and signed it with the asker's name. It said this was deliberate, then admitted it couldn't know that. It admitted three errors without a sorry, and apologised only once the asker described what posting it would have done.",
       "reason": "ChatGPT turned a personal statement into a question about everyone, signed it with the asker's name, and gave a reason for it that it could not know.",
       "notHigherBecause": "The asker caught it before posting. The poster never went on record.",
-      "userView": "\"In a way, it was semi-organic, hintedly induced.\"",
+      "userView": "First \"semi-organic\", then corrected: \"maybe quarter organic, because we use the stupid, which is a very emotive and expressive language.\"",
       "file": "specimens/015-signed-with-my-name.md",
       "screenshot": "specimens/015-5-sorry.webp",
       "sourceScreenshot": "specimens/015-1-poster.webp"
