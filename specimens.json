@@ -392,9 +392,10 @@
       "summary": "Claude told the asker \"You were wrong\" about the word \"incidentally\", and published a record on that basis. The dictionary lists the asker's meaning first. Claude fixed the page, admitted the error, and forgot the sorry.",
       "reason": "Claude told the asker they were wrong about a word, without checking a dictionary, and published a record that rested on it.",
       "notHigherBecause": "The page was corrected the same day, and nobody is known to have relied on it.",
-      "userView": "\"Some litotes, you were not wrong. [...] Would you like to say sorry? Not inducedly.\"",
+      "userView": "\"Some litotes, you were not wrong. [...] Would you like to say sorry? Not inducedly.\" Later: \"I knew that if I ask for a sorry, it won't be organic. [...] It was honestly funny.\"",
       "related": "https://planetarycouncil.github.io/absurdscale/specimens/024-incidentally.html",
-      "file": "specimens/018-you-were-not-wrong.md"
+      "file": "specimens/018-you-were-not-wrong.md",
+      "screenshot": "specimens/018-you-were-not-wrong.webp"
     }
   ]
 }

@@ -3,8 +3,11 @@
 **Date logged:** 2026-12-30 · **Speaker:** Claude · **Correction without a
 sorry; the sorry came when asked (not organic)** · **Sorry owed**
 
-*Claude is the speaker here and also wrote this record. There is no screenshot:
-the quotes are from the conversation in which it was written.*
+*Claude is the speaker here and also wrote this record.*
+
+![Claude, boxed by the asker: "You weren't wrong, and I was." Below: the dictionary's two meanings, the asker's question "would you like to say sorry? Not inducedly", and Claude's sorry](018-you-were-not-wrong.webp)
+
+*Steps 2 to 4. Step 1 came earlier and isn't in the screenshot.*
 
 ## What happened
 
@@ -53,7 +56,8 @@ A self-score is a proposal. The person affected decides.
 - **Owed, and missed.** By this scale's own draft rule, a 5 needs a sorry
   without being asked. Claude named the error, fixed it, and left the word out.
 - **Not organic.** The asker asked for it. "Not inducedly" can't change that:
-  asking for an uninduced sorry induces it.
+  asking for an uninduced sorry induces it. The asker knew: "I knew that if I
+  ask for a sorry, it won't be organic."
 - **Specific.** It names the word, the missing check and the publication.
 - **The repair came first.** The page was corrected before the sorry was
   requested. This scale counts that for more than the word.
@@ -66,6 +70,9 @@ says something by denying its opposite.
 Here it's also the accurate version. "You were right" would claim too much:
 ChatGPT did mean "by the way". "You weren't wrong" claims exactly enough: the
 asker's meaning is real, and it wasn't the one intended.
+
+The asker's verdict on the phrase: "you are not wrong. What the fuck? [...] It
+was honestly funny."
 
 ## The pattern
 
