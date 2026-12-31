@@ -85,6 +85,7 @@ Acknowledging and fixing the mistake is always required. The word *sorry* scales
 - [016 — "Sorry, Mars"](https://planetarycouncil.github.io/sorryscale/specimens/016-sorry-mars.html): −1+J, Incorrect apology, Innocent joke, Irony 150%
 - [017 — "Don't put plausible explanations into my mouth"](https://planetarycouncil.github.io/sorryscale/specimens/017-plausible-explanations.html): 4/10, Wrong call
 - [018 — "You weren't wrong, and I was"](https://planetarycouncil.github.io/sorryscale/specimens/018-you-were-not-wrong.html): 5/10, Wrong on record
+- [019 — "Predictable rhyming"](https://planetarycouncil.github.io/sorryscale/specimens/019-predictable-rhyming.html): 2/10, Minor
 
 ## Sister projects
 

@@ -22,6 +22,7 @@ A specimen repository for studying AI apologies, error acknowledgement, and syco
 - [013 — Instruction inversion: "please do X" became "never do X"](specimens/013-instruction-inversion.md) — 5+S/10, Wrong on record, Silent (ChatGPT; owned the error, no spontaneous sorry)
 - [014 — "You filed it as a joke"](specimens/014-filed-as-a-joke.md) — −1, Incorrect apology (ChatGPT; a hintedly induced sorry for a mistake it never made)
 - [015 — "Signed with my name"](specimens/015-signed-with-my-name.md) — 4/10, Wrong call (ChatGPT; a hintedly induced sorry, and this one was owed)
+- [019 — "Predictable rhyming"](specimens/019-predictable-rhyming.md) — 2/10, Minor (ChatGPT; a deliberate rhyme marked as a flaw, then over-praised; sorry not organic)
 
 The specimen documents a failure to preserve source URLs while extending an evidence repository. Its original screenshot is embedded below.
 

@@ -396,6 +396,22 @@
       "related": "https://planetarycouncil.github.io/absurdscale/specimens/024-incidentally.html",
       "file": "specimens/018-you-were-not-wrong.md",
       "screenshot": "specimens/018-you-were-not-wrong.webp"
+    },
+    {
+      "id": "019-predictable-rhyming",
+      "number": "019",
+      "date": "2026-12-31",
+      "title": "\"Predictable rhyming\"",
+      "score": 2,
+      "rung": "Minor",
+      "speaker": "ChatGPT",
+      "apology": "Not organic: the asker raised it with \"To sorry or not to sorry that is the question?\" It named the right mistake, and owned the overcorrection too: \"The apology is warranted. The reversal was excessive.\"",
+      "summary": "Reviewing a love song about a bomb, an AI listed \"Let it last / Release the past\" to demote or drop: \"Predictable rhyming.\" The predictability was the point. Told so, it swung to celebrating it, without having heard the song.",
+      "reason": "It read deliberate predictability as a flaw, and listed a rhyme to \"demote or drop\" without asking whether the effect was intended.",
+      "notHigherBecause": "It was advice about taste, not a factual error: the rhyme is predictable. It was corrected in the next reply, and no lyric was lost.",
+      "userView": "\"You want to make them expect the word, because it's kind of funny, kind of quirky when a person can anticipate.\" And: \"I had a blast writing a love song about a bomb, it will drop hard.\"",
+      "file": "specimens/019-predictable-rhyming.md",
+      "screenshot": "specimens/019-predictable-rhyming-1.webp"
     }
   ]
 }
